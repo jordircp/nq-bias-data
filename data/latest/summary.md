@@ -1,16 +1,17 @@
-# NQ datos · 2026-11-30 01:55 (NY)
+# NQ datos · 2026-11-30 02:25 (NY)
 
-Precio: **27151.5**
+Precio: **27108.75**
 
 Reglas FVG: tocar o atravesar con mecha NO invalida; solo se invalida con CIERRE de vela más allá del extremo contrario y entonces pasa a IFVG (cambia de papel). Importancia alta/media/baja según tamaño, desplazamiento, si está virgen y cercanía al precio: prioriza los de importancia alta.
 
-Día anterior (2026-11-27): PDH 26816.0 · PDL 26208.5 · cierre 26793.0 · semana 26782.75–27162.75
+Día anterior (2026-11-27): PDH 26816.0 · PDL 26208.5 · cierre 26793.0 · semana 26782.75–27166.25
 - asia: 26906.5 – 27085.0
-- overnight: 26782.75 – 27162.75
+- londres: 27100.75 – 27166.25
+- overnight: 26782.75 – 27166.25
 
-## 4h: alcista · HH y LL · CHoCH/MSS alcista: cierre por encima de 27137.00 (30/11 01:00 NY)
+## 4h: bajista · HH y LL · CHoCH/MSS bajista: cierre por debajo de 25998.00 (24/11 21:00 NY)
 Swing highs [27838.0, 26504.25, 27137.0] · swing lows [24976.5, 25998.0, 25027.5]
-Fib alcista (mínimo → máximo): 25027.5–27162.75 · 50 % 26095.12 · OTE 25838.9/25657.4/25475.9 · precio en premium
+Fib alcista (mínimo → máximo): 25027.5–27166.25 · 50 % 26096.88 · OTE 25840.22/25658.43/25476.64 · precio en premium
 - FVG bajista 30538.25–30705.25 (CE 30621.75, virgen, importancia media, 2026-10-14 06:00)
 - FVG bajista 30237.0–30465.75 (CE 30351.38, virgen, importancia media, 2026-10-14 10:00)
 - FVG bajista 29180.0–29431.5 (CE 29305.75, virgen, importancia media, 2026-10-29 14:00)
@@ -25,7 +26,7 @@ Fib alcista (mínimo → máximo): 25027.5–27162.75 · 50 % 26095.12 · OTE 25
 
 ## 1h: alcista · LH y HL · BOS alcista: cierre por encima de 27137.00 (30/11 01:00 NY)
 Swing highs [26949.5, 26509.75, 26350.75] · swing lows [25998.0, 25027.5, 26208.5]
-Fib alcista (mínimo → máximo): 26208.5–27162.75 · 50 % 26685.62 · OTE 26571.12/26490.0/26408.89 · precio en premium
+Fib alcista (mínimo → máximo): 26208.5–27166.25 · 50 % 26687.38 · OTE 26572.44/26491.04/26409.63 · precio en premium
 - FVG bajista 29180.0–29443.25 (CE 29311.62, virgen, importancia alta, 2026-10-29 16:00)
 - FVG bajista 28096.0–28376.5 (CE 28236.25, tocado, importancia alta, 2026-11-13 09:00)
 - FVG bajista 28059.75–28110.5 (CE 28085.12, virgen, importancia media, 2026-11-15 20:00)
@@ -37,24 +38,25 @@ Fib alcista (mínimo → máximo): 26208.5–27162.75 · 50 % 26685.62 · OTE 26
 - FVG alcista 26697.0–26782.75 (CE 26739.88, virgen, importancia media, 2026-11-27 12:30)
 - FVG alcista 25299.25–25664.75 (CE 25482.0, virgen, importancia alta, 2026-11-25 12:00)
 
-## 15m: alcista · HH y HL · BOS alcista: cierre por encima de 26603.50 (30/11 01:45 NY)
+## 15m: alcista · HH y HL · BOS alcista: cierre por encima de 26725.00 (30/11 02:00 NY)
 Swing highs [26997.5, 27085.0, 27120.0] · swing lows [25982.75, 26208.5, 26906.5]
 - FVG bajista 27566.0–27620.0 (CE 27593.0, virgen, importancia media, 2026-11-19 10:00)
 - FVG bajista 27353.0–27562.75 (CE 27457.88, tocado, importancia alta, 2026-11-19 10:15)
-- FVG bajista 27267.0–27332.75 (CE 27299.88, barrido (mecha lo atravesó, sin cierre), importancia alta, 2026-11-19 10:30)
+- FVG bajista 27267.0–27332.75 (CE 27299.88, barrido (mecha lo atravesó, sin cierre), importancia media, 2026-11-19 10:30)
 - FVG bajista 27023.25–27225.75 (CE 27124.5, tocado, importancia alta, 2026-11-19 11:45)
 - FVG alcista 26963.25–27036.0 (CE 26999.62, tocado, importancia media, 2026-11-29 21:45)
 - FVG alcista 26948.25–27033.0 (CE 26990.62, tocado, importancia media, 2026-11-30 00:00)
-- FVG alcista 26829.25–26895.25 (CE 26862.25, virgen, importancia media, 2026-11-29 18:15)
+- FVG alcista 26829.25–26895.25 (CE 26862.25, virgen, importancia alta, 2026-11-29 18:15)
 - FVG alcista 26641.25–26783.5 (CE 26712.38, tocado, importancia alta, 2026-11-27 12:45)
 - IFVG alcista 26617.0–26690.0 (CE 26653.5, invertido 27/11 12:45, importancia alta, 2026-11-24 03:45)
 - IFVG alcista 26400.5–26490.5 (CE 26445.5, invertido 27/11 10:30, importancia media, 2026-11-24 05:30)
 
-## 5m: alcista · HH y HL · BOS alcista: cierre por encima de 27120.00 (30/11 01:30 NY)
-Swing highs [27120.0, 27114.0, 27162.75] · swing lows [26906.5, 27024.5, 27070.25]
-- FVG alcista 27117.75–27128.0 (CE 27122.88, barrido (mecha lo atravesó, sin cierre), importancia baja, 2026-11-30 01:25)
-- IFVG alcista 27071.0–27083.25 (CE 27077.12, invertido 30/11 00:40, importancia baja, 2026-11-30 00:15)
+## 5m: bajista · HH y HL · CHoCH/MSS bajista: cierre por debajo de 27116.25 (30/11 02:20 NY)
+Swing highs [27114.0, 27162.75, 27166.25] · swing lows [27024.5, 27070.25, 27116.25]
+- IFVG bajista 27117.75–27128.0 (CE 27122.88, invertido 30/11 02:20, importancia media, 2026-11-30 01:25)
+- FVG bajista 27113.75–27122.75 (CE 27118.25, virgen, importancia media, 2026-11-30 02:20)
 - FVG alcista 26948.25–27072.0 (CE 27010.12, tocado, importancia alta, 2026-11-30 00:00)
+- FVG alcista 27055.75–27058.25 (CE 27057.0, virgen, importancia media, 2026-11-30 00:35)
 - IFVG alcista 27035.25–27051.5 (CE 27043.38, invertido 30/11 00:00, importancia media, 2026-11-29 20:20)
 - FVG alcista 26958.75–27036.0 (CE 26997.38, tocado, importancia alta, 2026-11-29 21:45)
 - FVG alcista 26666.25–26783.5 (CE 26724.88, tocado, importancia alta, 2026-11-27 12:55)
