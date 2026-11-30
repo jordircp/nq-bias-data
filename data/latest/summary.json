@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-11-30 07:35",
-  "ultima_vela_ny": "2026-11-30 02:25",
-  "precio": 27108.75,
+  "generado_utc": "2026-11-30 14:05",
+  "ultima_vela_ny": "2026-11-30 08:55",
+  "precio": 26918.0,
   "dia_anterior": {
     "fecha": "2026-11-27",
     "PDH": 26816.0,
@@ -18,7 +18,7 @@
     },
     "londres": {
       "maximo": 27166.25,
-      "minimo": 27100.75
+      "minimo": 26956.0
     },
     "ny_am": null,
     "overnight": {
@@ -68,17 +68,6 @@
         },
         {
           "tf": "4h",
-          "arriba": 29431.5,
-          "abajo": 29180.0,
-          "ce": 29305.75,
-          "tamano": 251.5,
-          "hora_ny": "2026-10-29 14:00",
-          "tipo": "bajista",
-          "estado": "virgen",
-          "importancia": "media"
-        },
-        {
-          "tf": "4h",
           "arriba": 28328.75,
           "abajo": 28111.75,
           "ce": 28220.25,
@@ -118,8 +107,8 @@
           "tamano": 90.5,
           "hora_ny": "2026-11-29 17:00",
           "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "media"
+          "estado": "tocado",
+          "importancia": "baja"
         },
         {
           "tf": "4h",
@@ -156,10 +145,10 @@
         },
         {
           "tf": "4h",
-          "arriba": 26007.0,
+          "arriba": 25997.5,
           "abajo": 25812.25,
-          "ce": 25909.62,
-          "tamano": 194.75,
+          "ce": 25904.88,
+          "tamano": 185.25,
           "hora_ny": "2026-11-25 13:00",
           "tipo": "alcista",
           "estado": "virgen",
@@ -185,12 +174,12 @@
     },
     "1h": {
       "estructura": {
-        "tendencia": "alcista · LH y HL",
+        "tendencia": "alcista · HH y HL",
         "evento": "BOS alcista: cierre por encima de 27137.00 (30/11 01:00 NY)",
         "ultimos_swing_high": [
-          26949.5,
-          26509.75,
-          26350.75
+          26350.75,
+          27085.0,
+          27166.25
         ],
         "ultimos_swing_low": [
           25998.0,
@@ -245,28 +234,6 @@
         },
         {
           "tf": "1h",
-          "arriba": 27070.25,
-          "abajo": 26991.25,
-          "ce": 27030.75,
-          "tamano": 79.0,
-          "hora_ny": "2026-11-30 00:00",
-          "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "media"
-        },
-        {
-          "tf": "1h",
-          "arriba": 26965.5,
-          "abajo": 26928.25,
-          "ce": 26946.88,
-          "tamano": 37.25,
-          "hora_ny": "2026-11-19 12:00",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 29/11 18:00",
-          "importancia": "baja"
-        },
-        {
-          "tf": "1h",
           "arriba": 26935.0,
           "abajo": 26816.0,
           "ce": 26875.5,
@@ -285,7 +252,7 @@
           "hora_ny": "2026-11-24 03:00",
           "tipo": "IFVG alcista",
           "estado": "invertido 29/11 18:00",
-          "importancia": "media"
+          "importancia": "alta"
         },
         {
           "tf": "1h",
@@ -296,6 +263,39 @@
           "hora_ny": "2026-11-27 12:30",
           "tipo": "alcista",
           "estado": "virgen",
+          "importancia": "media"
+        },
+        {
+          "tf": "1h",
+          "arriba": 26606.0,
+          "abajo": 26574.5,
+          "ce": 26590.25,
+          "tamano": 31.5,
+          "hora_ny": "2026-11-24 04:00",
+          "tipo": "IFVG alcista",
+          "estado": "invertido 27/11 12:30",
+          "importancia": "baja"
+        },
+        {
+          "tf": "1h",
+          "arriba": 26195.75,
+          "abajo": 26167.5,
+          "ce": 26181.62,
+          "tamano": 28.25,
+          "hora_ny": "2026-11-25 19:00",
+          "tipo": "alcista",
+          "estado": "virgen",
+          "importancia": "baja"
+        },
+        {
+          "tf": "1h",
+          "arriba": 25960.25,
+          "abajo": 25812.25,
+          "ce": 25886.25,
+          "tamano": 148.0,
+          "hora_ny": "2026-11-25 13:00",
+          "tipo": "alcista",
+          "estado": "tocado",
           "importancia": "media"
         },
         {
@@ -329,31 +329,20 @@
     },
     "15m": {
       "estructura": {
-        "tendencia": "alcista · HH y HL",
-        "evento": "BOS alcista: cierre por encima de 26725.00 (30/11 02:00 NY)",
+        "tendencia": "bajista · LH y LL",
+        "evento": "CHoCH/MSS bajista: cierre por debajo de 27024.50 (30/11 04:00 NY)",
         "ultimos_swing_high": [
-          26997.5,
-          27085.0,
-          27120.0
+          27166.25,
+          27073.0,
+          27049.0
         ],
         "ultimos_swing_low": [
-          25982.75,
-          26208.5,
-          26906.5
+          27024.5,
+          26948.0,
+          26895.25
         ]
       },
       "fvg_abiertos": [
-        {
-          "tf": "15m",
-          "arriba": 27620.0,
-          "abajo": 27566.0,
-          "ce": 27593.0,
-          "tamano": 54.0,
-          "hora_ny": "2026-11-19 10:00",
-          "tipo": "bajista",
-          "estado": "virgen",
-          "importancia": "media"
-        },
         {
           "tf": "15m",
           "arriba": 27562.75,
@@ -389,24 +378,35 @@
         },
         {
           "tf": "15m",
-          "arriba": 27036.0,
-          "abajo": 26963.25,
-          "ce": 26999.62,
-          "tamano": 72.75,
-          "hora_ny": "2026-11-29 21:45",
-          "tipo": "alcista",
-          "estado": "tocado",
-          "importancia": "media"
+          "arriba": 27088.5,
+          "abajo": 27085.25,
+          "ce": 27086.88,
+          "tamano": 3.25,
+          "hora_ny": "2026-11-30 00:30",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 30/11 03:00",
+          "importancia": "baja"
         },
         {
           "tf": "15m",
-          "arriba": 27033.0,
-          "abajo": 26948.25,
-          "ce": 26990.62,
-          "tamano": 84.75,
-          "hora_ny": "2026-11-30 00:00",
-          "tipo": "alcista",
-          "estado": "tocado",
+          "arriba": 27046.5,
+          "abajo": 27041.0,
+          "ce": 27043.75,
+          "tamano": 5.5,
+          "hora_ny": "2026-11-30 05:30",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 30/11 06:00",
+          "importancia": "baja"
+        },
+        {
+          "tf": "15m",
+          "arriba": 26995.25,
+          "abajo": 26978.25,
+          "ce": 26986.75,
+          "tamano": 17.0,
+          "hora_ny": "2026-11-30 08:15",
+          "tipo": "bajista",
+          "estado": "virgen",
           "importancia": "media"
         },
         {
@@ -417,8 +417,8 @@
           "tamano": 66.0,
           "hora_ny": "2026-11-29 18:15",
           "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "alta"
+          "estado": "tocado",
+          "importancia": "media"
         },
         {
           "tf": "15m",
@@ -433,114 +433,116 @@
         },
         {
           "tf": "15m",
-          "arriba": 26690.0,
-          "abajo": 26617.0,
-          "ce": 26653.5,
-          "tamano": 73.0,
-          "hora_ny": "2026-11-24 03:45",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 27/11 12:45",
-          "importancia": "alta"
+          "arriba": 26506.25,
+          "abajo": 26446.0,
+          "ce": 26476.12,
+          "tamano": 60.25,
+          "hora_ny": "2026-11-27 10:30",
+          "tipo": "alcista",
+          "estado": "tocado",
+          "importancia": "media"
         },
         {
           "tf": "15m",
-          "arriba": 26490.5,
-          "abajo": 26400.5,
-          "ce": 26445.5,
-          "tamano": 90.0,
-          "hora_ny": "2026-11-24 05:30",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 27/11 10:30",
+          "arriba": 25479.0,
+          "abajo": 25299.25,
+          "ce": 25389.12,
+          "tamano": 179.75,
+          "hora_ny": "2026-11-25 12:00",
+          "tipo": "alcista",
+          "estado": "virgen",
           "importancia": "media"
         }
       ],
       "fibonacci": null,
       "liquidez_iguales": {
-        "maximos_iguales": [],
+        "maximos_iguales": [
+          27072.25
+        ],
         "minimos_iguales": []
       }
     },
     "5m": {
       "estructura": {
-        "tendencia": "bajista · HH y HL",
-        "evento": "CHoCH/MSS bajista: cierre por debajo de 27116.25 (30/11 02:20 NY)",
+        "tendencia": "bajista · HH y LL",
+        "evento": "BOS bajista: cierre por debajo de 26895.25 (30/11 08:35 NY)",
         "ultimos_swing_high": [
-          27114.0,
-          27162.75,
-          27166.25
+          27061.25,
+          27040.5,
+          27049.0
         ],
         "ultimos_swing_low": [
-          27024.5,
-          27070.25,
-          27116.25
+          26980.25,
+          26980.25,
+          26870.25
         ]
       },
       "fvg_abiertos": [
         {
           "tf": "5m",
-          "arriba": 27128.0,
-          "abajo": 27117.75,
-          "ce": 27122.88,
-          "tamano": 10.25,
-          "hora_ny": "2026-11-30 01:25",
+          "arriba": 27072.0,
+          "abajo": 27062.75,
+          "ce": 27067.38,
+          "tamano": 9.25,
+          "hora_ny": "2026-11-30 03:55",
+          "tipo": "bajista",
+          "estado": "barrido (mecha lo atravesó, sin cierre)",
+          "importancia": "baja"
+        },
+        {
+          "tf": "5m",
+          "arriba": 27031.0,
+          "abajo": 26997.25,
+          "ce": 27014.12,
+          "tamano": 33.75,
+          "hora_ny": "2026-11-30 07:50",
           "tipo": "IFVG bajista",
-          "estado": "invertido 30/11 02:20",
+          "estado": "invertido 30/11 08:15",
+          "importancia": "alta"
+        },
+        {
+          "tf": "5m",
+          "arriba": 26964.0,
+          "abajo": 26943.75,
+          "ce": 26953.88,
+          "tamano": 20.25,
+          "hora_ny": "2026-11-30 07:10",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 30/11 08:30",
+          "importancia": "alta"
+        },
+        {
+          "tf": "5m",
+          "arriba": 26954.75,
+          "abajo": 26934.75,
+          "ce": 26944.75,
+          "tamano": 20.0,
+          "hora_ny": "2026-11-30 08:30",
+          "tipo": "bajista",
+          "estado": "barrido (mecha lo atravesó, sin cierre)",
           "importancia": "media"
         },
         {
           "tf": "5m",
-          "arriba": 27122.75,
-          "abajo": 27113.75,
-          "ce": 27118.25,
-          "tamano": 9.0,
-          "hora_ny": "2026-11-30 02:20",
+          "arriba": 26936.75,
+          "abajo": 26927.25,
+          "ce": 26932.0,
+          "tamano": 9.5,
+          "hora_ny": "2026-11-30 08:50",
           "tipo": "bajista",
           "estado": "virgen",
           "importancia": "media"
         },
         {
           "tf": "5m",
-          "arriba": 27072.0,
-          "abajo": 26948.25,
-          "ce": 27010.12,
-          "tamano": 123.75,
-          "hora_ny": "2026-11-30 00:00",
-          "tipo": "alcista",
-          "estado": "tocado",
-          "importancia": "alta"
-        },
-        {
-          "tf": "5m",
-          "arriba": 27058.25,
-          "abajo": 27055.75,
-          "ce": 27057.0,
-          "tamano": 2.5,
-          "hora_ny": "2026-11-30 00:35",
+          "arriba": 26840.0,
+          "abajo": 26829.25,
+          "ce": 26834.62,
+          "tamano": 10.75,
+          "hora_ny": "2026-11-29 18:15",
           "tipo": "alcista",
           "estado": "virgen",
           "importancia": "media"
-        },
-        {
-          "tf": "5m",
-          "arriba": 27051.5,
-          "abajo": 27035.25,
-          "ce": 27043.38,
-          "tamano": 16.25,
-          "hora_ny": "2026-11-29 20:20",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 30/11 00:00",
-          "importancia": "media"
-        },
-        {
-          "tf": "5m",
-          "arriba": 27036.0,
-          "abajo": 26958.75,
-          "ce": 26997.38,
-          "tamano": 77.25,
-          "hora_ny": "2026-11-29 21:45",
-          "tipo": "alcista",
-          "estado": "tocado",
-          "importancia": "alta"
         },
         {
           "tf": "5m",
@@ -552,20 +554,45 @@
           "tipo": "alcista",
           "estado": "tocado",
           "importancia": "alta"
+        },
+        {
+          "tf": "5m",
+          "arriba": 26639.25,
+          "abajo": 26621.0,
+          "ce": 26630.12,
+          "tamano": 18.25,
+          "hora_ny": "2026-11-27 12:50",
+          "tipo": "alcista",
+          "estado": "virgen",
+          "importancia": "baja"
+        },
+        {
+          "tf": "5m",
+          "arriba": 26521.75,
+          "abajo": 26447.0,
+          "ce": 26484.38,
+          "tamano": 74.75,
+          "hora_ny": "2026-11-27 10:35",
+          "tipo": "alcista",
+          "estado": "tocado",
+          "importancia": "media"
         }
       ],
       "fibonacci": null,
       "liquidez_iguales": {
-        "maximos_iguales": [],
+        "maximos_iguales": [
+          27040.75,
+          27061.25
+        ],
         "minimos_iguales": [
-          26928.0
+          26979.75
         ]
       }
     }
   },
   "estadisticas": {
     "dias_analizados": 46,
-    "rango_medio_20d": 1067.3,
+    "rango_medio_20d": 1064.5,
     "rango_medio_5d": 1413.0,
     "pct_dias_toman_pdh": 41,
     "pct_dias_toman_pdl": 57,
@@ -587,14 +614,14 @@
       "pct_toma_pdl": 82,
       "pct_toma_pdh": 9,
       "pct_cierra_arriba_de_apertura": 45,
-      "rebote_medio_desde_apertura": 331.3
+      "rebote_medio_desde_apertura": 328.4
     },
     "tras_dia_alcista_fuerte": {
       "casos": 13,
       "pct_toma_pdh": 69,
       "pct_toma_pdl": 38,
       "pct_cierra_abajo_de_apertura": 54,
-      "retroceso_medio_desde_apertura": 557.8
+      "retroceso_medio_desde_apertura": 553.4
     },
     "dia_anterior_tipo": "neutro"
   },
@@ -630,6 +657,96 @@
   ],
   "noticias_24h": [
     {
+      "hora_alemania": "30/11 15:02",
+      "titular": "Will the Fed Cause a Recession?",
+      "fuente": "robinjbrooks.substack.com",
+      "impacto": "-"
+    },
+    {
+      "hora_alemania": "30/11 14:55",
+      "titular": "Earthquake Magnitude 6.7 Strikes Southern Mexico",
+      "fuente": "@cablefxmacro",
+      "impacto": "low"
+    },
+    {
+      "hora_alemania": "30/11 14:30",
+      "titular": "Canada gross domestic product by industry, September 2026",
+      "fuente": "statcan.gc.ca",
+      "impacto": "high"
+    },
+    {
+      "hora_alemania": "30/11 14:11",
+      "titular": "S\\u00e1nchez's defeat puts Spain on course for a rightward shift &#x97; and a reset with Trump",
+      "fuente": "cnbc.com",
+      "impacto": "-"
+    },
+    {
+      "hora_alemania": "30/11 14:07",
+      "titular": "Germany inflation rate of +2.6% expected in November 2026",
+      "fuente": "destatis.de",
+      "impacto": "low"
+    },
+    {
+      "hora_alemania": "30/11 13:30",
+      "titular": "CMC Markets Scraps Fees on Tax-Wrapped Accounts Ahead of UK Savings Levy Hikes",
+      "fuente": "financemagnates.com",
+      "impacto": "-"
+    },
+    {
+      "hora_alemania": "30/11 12:58",
+      "titular": "Reuters: Three sources said Iraq is considering suspending its OPEC membership due to disagreements with Saudi Arabia over production capacity",
+      "fuente": "@jinshishuju",
+      "impacto": "medium"
+    },
+    {
+      "hora_alemania": "30/11 12:47",
+      "titular": "USD and Equities Bid at Month-End",
+      "fuente": "marctomarket.com",
+      "impacto": "-"
+    },
+    {
+      "hora_alemania": "30/11 11:59",
+      "titular": "EUR/USD Remains Near March 2025 Lows as Fed Decision Approaches",
+      "fuente": "dailyforex.com",
+      "impacto": "-"
+    },
+    {
+      "hora_alemania": "30/11 11:44",
+      "titular": "Trump To Axios: Israel Shouldn't Attack Iran Before New Government Is Formed",
+      "fuente": "@FirstSquawk",
+      "impacto": "low"
+    },
+    {
+      "hora_alemania": "30/11 11:02",
+      "titular": "Italian consumer prices (provisional data) - November 2026",
+      "fuente": "istat.it",
+      "impacto": "low"
+    },
+    {
+      "hora_alemania": "30/11 10:31",
+      "titular": "UK Money and Credit - October 2026",
+      "fuente": "bankofengland.co.uk",
+      "impacto": "low"
+    },
+    {
+      "hora_alemania": "30/11 10:23",
+      "titular": "BOJ chief signals strong chance of December rate hike",
+      "fuente": "brecorder.com",
+      "impacto": "-"
+    },
+    {
+      "hora_alemania": "30/11 09:02",
+      "titular": "Swiss KOF Economic Barometer declines, yet outlook remains steady",
+      "fuente": "kof.ethz.ch",
+      "impacto": "low"
+    },
+    {
+      "hora_alemania": "30/11 08:57",
+      "titular": "China's yuan hovers at 4-week high, set for 5th straight monthly rise",
+      "fuente": "brecorder.com",
+      "impacto": "-"
+    },
+    {
       "hora_alemania": "30/11 08:03",
       "titular": "German retail sales in October 2026 were 0.5% higher in real terms than in the previous month",
       "fuente": "destatis.de",
@@ -654,12 +771,6 @@
       "impacto": "low"
     },
     {
-      "hora_alemania": "30/11 05:33",
-      "titular": "Trump: I would like to see President Putin pull back all Military aggression against territories throughout Europe",
-      "fuente": "@realDonaldTrump",
-      "impacto": "low"
-    },
-    {
       "hora_alemania": "30/11 05:14",
       "titular": "Business confidence brightens ahead of RBNZ&#x92;s next OCR review",
       "fuente": "interest.co.nz",
@@ -669,12 +780,6 @@
       "hora_alemania": "30/11 04:31",
       "titular": "Iran&#x92;s currency collapses as US sanctions, inflation bite",
       "fuente": "semafor.com",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "30/11 03:45",
-      "titular": "BOJ chief signals strong chance of December rate hike",
-      "fuente": "channelnewsasia.com",
       "impacto": "-"
     },
     {
@@ -699,84 +804,6 @@
       "hora_alemania": "30/11 02:07",
       "titular": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
       "fuente": "channelnewsasia.com",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "30/11 02:06",
-      "titular": "BoJ's Ueda: Speech at a Meeting with Business Leaders in Nagoya",
-      "fuente": "boj.or.jp",
-      "impacto": "medium"
-    },
-    {
-      "hora_alemania": "30/11 01:33",
-      "titular": "AU Financial Aggregates October 2026",
-      "fuente": "rba.gov.au",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "30/11 01:32",
-      "titular": "Business Indicators, Australia, September 2026",
-      "fuente": "abs.gov.au",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "30/11 01:32",
-      "titular": "AU: Monthly Household Spending Indicator, October 2026",
-      "fuente": "abs.gov.au",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "30/11 01:10",
-      "titular": "ANZ New Zealand Business Outlook: Optimism",
-      "fuente": "anz.co.nz",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "30/11 01:00",
-      "titular": "Bond Traders Look to Jobs Data for Clues on Fed&#x92;s Rate-Hike Path",
-      "fuente": "finance.yahoo.com",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "30/11 00:51",
-      "titular": "Japan: Preliminary Report on the Current Survey of Commerce",
-      "fuente": "meti.go.jp",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "30/11 00:51",
-      "titular": "Japan: Indices of Industrial Production for October, 2026 (Preliminary Report)",
-      "fuente": "meti.go.jp",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "30/11 00:00",
-      "titular": "Australian Dollar Outlook: Bullock, GDP and NFP Raise the Stakes for AUD/USD",
-      "fuente": "forex.com",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "29/11 23:00",
-      "titular": "Week ahead: All Roads Lead to Payrolls  | Nov 29 - Dec 5",
-      "fuente": "@ForexFactory",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "29/11 22:00",
-      "titular": "France slips into recession: What next for ailing economy as elections loom",
-      "fuente": "aljazeera.com",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "29/11 19:23",
-      "titular": "42nd OPEC and non-OPEC Ministerial Meeting",
-      "fuente": "opec.org",
-      "impacto": "low"
-    },
-    {
-      "hora_alemania": "29/11 18:00",
-      "titular": "Weekly Forex Forecast: Major Markets Face Key Technical and Economic Tests",
-      "fuente": "dailyforex.com",
       "impacto": "-"
     }
   ]
