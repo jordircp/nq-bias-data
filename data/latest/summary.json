@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-01 14:05",
-  "ultima_vela_ny": "2026-12-01 08:55",
-  "precio": 27230.75,
+  "generado_utc": "2026-12-01 14:35",
+  "ultima_vela_ny": "2026-12-01 09:25",
+  "precio": 27214.5,
   "dia_anterior": {
     "fecha": "2026-11-30",
     "PDH": 27239.5,
@@ -156,10 +156,10 @@
         },
         {
           "tf": "4h",
-          "arriba": 25997.5,
+          "arriba": 26007.0,
           "abajo": 25812.25,
-          "ce": 25904.88,
-          "tamano": 185.25,
+          "ce": 25909.62,
+          "tamano": 194.75,
           "hora_ny": "2026-11-25 13:00",
           "tipo": "alcista",
           "estado": "virgen",
@@ -188,9 +188,9 @@
         "tendencia": "alcista · HH y HL",
         "evento": "BOS alcista: cierre por encima de 27317.50 (01/12 06:00 NY)",
         "ultimos_swing_high": [
-          27166.25,
           27239.5,
-          27317.5
+          27317.5,
+          27421.75
         ],
         "ultimos_swing_low": [
           26870.25,
@@ -223,17 +223,6 @@
         },
         {
           "tf": "1h",
-          "arriba": 28110.5,
-          "abajo": 28059.75,
-          "ce": 28085.12,
-          "tamano": 50.75,
-          "hora_ny": "2026-11-15 20:00",
-          "tipo": "bajista",
-          "estado": "virgen",
-          "importancia": "media"
-        },
-        {
-          "tf": "1h",
           "arriba": 27620.0,
           "abajo": 27429.75,
           "ce": 27524.88,
@@ -242,6 +231,17 @@
           "tipo": "bajista",
           "estado": "virgen",
           "importancia": "alta"
+        },
+        {
+          "tf": "1h",
+          "arriba": 27301.25,
+          "abajo": 27248.25,
+          "ce": 27274.75,
+          "tamano": 53.0,
+          "hora_ny": "2026-12-01 08:00",
+          "tipo": "bajista",
+          "estado": "virgen",
+          "importancia": "media"
         },
         {
           "tf": "1h",
@@ -400,17 +400,6 @@
         },
         {
           "tf": "15m",
-          "arriba": 27193.0,
-          "abajo": 27183.5,
-          "ce": 27188.25,
-          "tamano": 9.5,
-          "hora_ny": "2026-12-01 05:00",
-          "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "media"
-        },
-        {
-          "tf": "15m",
           "arriba": 27120.0,
           "abajo": 27091.75,
           "ce": 27105.88,
@@ -444,6 +433,17 @@
         },
         {
           "tf": "15m",
+          "arriba": 26895.25,
+          "abajo": 26829.25,
+          "ce": 26862.25,
+          "tamano": 66.0,
+          "hora_ny": "2026-11-29 18:15",
+          "tipo": "alcista",
+          "estado": "tocado",
+          "importancia": "media"
+        },
+        {
+          "tf": "15m",
           "arriba": 26783.5,
           "abajo": 26641.25,
           "ce": 26712.38,
@@ -467,8 +467,8 @@
         "tendencia": "bajista · LH y LL",
         "evento": "BOS bajista: cierre por debajo de 27223.50 (01/12 08:35 NY)",
         "ultimos_swing_high": [
-          27379.75,
           27346.25,
+          27264.25,
           27264.25
         ],
         "ultimos_swing_low": [
@@ -513,24 +513,13 @@
         },
         {
           "tf": "5m",
-          "arriba": 27228.0,
-          "abajo": 27221.0,
-          "ce": 27224.5,
-          "tamano": 7.0,
-          "hora_ny": "2026-12-01 08:35",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 01/12 08:45",
-          "importancia": "media"
-        },
-        {
-          "tf": "5m",
           "arriba": 27225.25,
           "abajo": 27221.0,
           "ce": 27223.12,
           "tamano": 4.25,
           "hora_ny": "2026-12-01 08:45",
-          "tipo": "alcista",
-          "estado": "tocado",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 01/12 09:05",
           "importancia": "media"
         },
         {
@@ -551,6 +540,17 @@
           "ce": 27096.38,
           "tamano": 7.25,
           "hora_ny": "2026-12-01 02:40",
+          "tipo": "alcista",
+          "estado": "virgen",
+          "importancia": "media"
+        },
+        {
+          "tf": "5m",
+          "arriba": 27084.0,
+          "abajo": 27078.75,
+          "ce": 27081.38,
+          "tamano": 5.25,
+          "hora_ny": "2026-12-01 02:35",
           "tipo": "alcista",
           "estado": "virgen",
           "importancia": "baja"
@@ -581,7 +581,7 @@
   },
   "estadisticas": {
     "dias_analizados": 46,
-    "rango_medio_20d": 1053.2,
+    "rango_medio_20d": 1056.0,
     "rango_medio_5d": 1224.0,
     "pct_dias_toman_pdh": 41,
     "pct_dias_toman_pdl": 54,
@@ -603,14 +603,14 @@
       "pct_toma_pdl": 82,
       "pct_toma_pdh": 9,
       "pct_cierra_arriba_de_apertura": 45,
-      "rebote_medio_desde_apertura": 328.4
+      "rebote_medio_desde_apertura": 331.3
     },
     "tras_dia_alcista_fuerte": {
       "casos": 12,
       "pct_toma_pdh": 67,
       "pct_toma_pdl": 33,
       "pct_cierra_abajo_de_apertura": 50,
-      "retroceso_medio_desde_apertura": 569.1
+      "retroceso_medio_desde_apertura": 573.8
     },
     "dia_anterior_tipo": "neutro"
   },
@@ -664,6 +664,18 @@
     }
   ],
   "noticias_24h": [
+    {
+      "hora_alemania": "01/12 15:30",
+      "titular": "Canada's manufacturing sector production fell again in November",
+      "fuente": "pmi.spglobal.com",
+      "impacto": "medium"
+    },
+    {
+      "hora_alemania": "01/12 15:21",
+      "titular": "France&#x92;s Fiscal Strains: A European Test of a Global Challenge",
+      "fuente": "pimco.com",
+      "impacto": "-"
+    },
     {
       "hora_alemania": "01/12 14:51",
       "titular": "Statement of Jensen Huang",
@@ -801,18 +813,6 @@
       "titular": "RBA Index of Commodity Prices - November 2026",
       "fuente": "rba.gov.au",
       "impacto": "low"
-    },
-    {
-      "hora_alemania": "01/12 05:59",
-      "titular": "Vintage Pok\\u00e9mon Cards Sell For Over Seven-Figures At Auction",
-      "fuente": "articles.starcitygames.com",
-      "impacto": "-"
-    },
-    {
-      "hora_alemania": "01/12 05:13",
-      "titular": "U.S. Dollar Tests Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
-      "fuente": "fxempire.com",
-      "impacto": "-"
     }
   ]
 }

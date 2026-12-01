@@ -1,6 +1,6 @@
-# NQ datos · 2026-12-01 08:55 (NY)
+# NQ datos · 2026-12-01 09:25 (NY)
 
-Precio: **27230.75**
+Precio: **27214.5**
 
 Reglas FVG: tocar o atravesar con mecha NO invalida; solo se invalida con CIERRE de vela más allá del extremo contrario y entonces pasa a IFVG (cambia de papel). Importancia alta/media/baja según tamaño, desplazamiento, si está virgen y cercanía al precio: prioriza los de importancia alta.
 
@@ -22,15 +22,15 @@ Fib alcista (mínimo → máximo): 26870.25–27421.75 · 50 % 27146.0 · OTE 27
 - FVG alcista 26436.0–26782.75 (CE 26609.38, virgen, importancia media, 2026-11-27 09:00)
 - IFVG alcista 26574.5–26707.0 (CE 26640.75, invertido 27/11 09:00, importancia media, 2026-11-24 01:00)
 - FVG alcista 26169.5–26230.0 (CE 26199.75, tocado, importancia baja, 2026-11-25 17:00)
-- FVG alcista 25812.25–25997.5 (CE 25904.88, virgen, importancia media, 2026-11-25 13:00)
+- FVG alcista 25812.25–26007.0 (CE 25909.62, virgen, importancia media, 2026-11-25 13:00)
 
 ## 1h: alcista · HH y HL · BOS alcista: cierre por encima de 27317.50 (01/12 06:00 NY)
-Swing highs [27166.25, 27239.5, 27317.5] · swing lows [26870.25, 27022.5, 27040.75]
+Swing highs [27239.5, 27317.5, 27421.75] · swing lows [26870.25, 27022.5, 27040.75]
 Fib alcista (mínimo → máximo): 27040.75–27421.75 · 50 % 27231.25 · OTE 27185.53/27153.15/27120.76 · precio en discount
 - FVG bajista 29180.0–29443.25 (CE 29311.62, virgen, importancia alta, 2026-10-29 16:00)
 - FVG bajista 28096.0–28376.5 (CE 28236.25, tocado, importancia alta, 2026-11-13 09:00)
-- FVG bajista 28059.75–28110.5 (CE 28085.12, virgen, importancia media, 2026-11-15 20:00)
 - FVG bajista 27429.75–27620.0 (CE 27524.88, virgen, importancia alta, 2026-11-19 10:00)
+- FVG bajista 27248.25–27301.25 (CE 27274.75, virgen, importancia media, 2026-12-01 08:00)
 - FVG alcista 27207.5–27290.25 (CE 27248.88, barrido (mecha lo atravesó, sin cierre), importancia media, 2026-12-01 05:00)
 - IFVG alcista 27062.75–27078.0 (CE 27070.38, invertido 30/11 12:00, importancia baja, 2026-11-30 03:00)
 - FVG alcista 26816.0–26935.0 (CE 26875.5, tocado, importancia media, 2026-11-29 18:00)
@@ -45,22 +45,22 @@ Swing highs [27229.75, 27317.5, 27421.75] · swing lows [27117.25, 27040.75, 271
 - FVG bajista 27353.0–27562.75 (CE 27457.88, tocado, importancia alta, 2026-11-19 10:15)
 - FVG bajista 27264.0–27309.25 (CE 27286.62, tocado, importancia alta, 2026-12-01 08:00)
 - IFVG bajista 27232.25–27268.5 (CE 27250.38, invertido 01/12 08:30, importancia media, 2026-12-01 05:30)
-- FVG alcista 27183.5–27193.0 (CE 27188.25, virgen, importancia media, 2026-12-01 05:00)
 - IFVG alcista 27091.75–27120.0 (CE 27105.88, invertido 01/12 02:45, importancia media, 2026-12-01 01:00)
 - FVG alcista 27112.75–27116.5 (CE 27114.62, virgen, importancia media, 2026-12-01 02:45)
 - FVG alcista 27089.5–27100.0 (CE 27094.75, virgen, importancia media, 2026-12-01 02:30)
+- FVG alcista 26829.25–26895.25 (CE 26862.25, tocado, importancia media, 2026-11-29 18:15)
 - FVG alcista 26641.25–26783.5 (CE 26712.38, tocado, importancia alta, 2026-11-27 12:45)
 Máximos iguales [] · mínimos iguales [27040.38]
 
 ## 5m: bajista · LH y LL · BOS bajista: cierre por debajo de 27223.50 (01/12 08:35 NY)
-Swing highs [27379.75, 27346.25, 27264.25] · swing lows [27301.25, 27223.5, 27193.0]
+Swing highs [27346.25, 27264.25, 27264.25] · swing lows [27301.25, 27223.5, 27193.0]
 - FVG bajista 27371.25–27373.75 (CE 27372.5, barrido (mecha lo atravesó, sin cierre), importancia baja, 2026-12-01 06:55)
 - FVG bajista 27277.5–27312.5 (CE 27295.0, virgen, importancia alta, 2026-12-01 08:05)
 - IFVG bajista 27260.0–27268.5 (CE 27264.25, invertido 01/12 08:10, importancia baja, 2026-12-01 05:40)
-- IFVG alcista 27221.0–27228.0 (CE 27224.5, invertido 01/12 08:45, importancia media, 2026-12-01 08:35)
-- FVG alcista 27221.0–27225.25 (CE 27223.12, tocado, importancia media, 2026-12-01 08:45)
+- IFVG bajista 27221.0–27225.25 (CE 27223.12, invertido 01/12 09:05, importancia media, 2026-12-01 08:45)
 - FVG alcista 27174.75–27201.75 (CE 27188.25, tocado, importancia alta, 2026-12-01 05:00)
-- FVG alcista 27092.75–27100.0 (CE 27096.38, virgen, importancia baja, 2026-12-01 02:40)
+- FVG alcista 27092.75–27100.0 (CE 27096.38, virgen, importancia media, 2026-12-01 02:40)
+- FVG alcista 27078.75–27084.0 (CE 27081.38, virgen, importancia baja, 2026-12-01 02:35)
 - FVG alcista 26666.25–26783.5 (CE 26724.88, tocado, importancia alta, 2026-11-27 12:55)
 Máximos iguales [27264.25] · mínimos iguales [27193.0, 27325.75]
 
@@ -72,6 +72,8 @@ Máximos iguales [27264.25] · mínimos iguales [27193.0, 27325.75]
 - Próximo ALTO: 2026-12-04 14:30 · Unemployment Rate · previsión 4.1%
 
 ## Titulares últimas 24 h (Forex Factory News, hora de Alemania, más recientes arriba)
+- 01/12 15:30 · [medium] Canada's manufacturing sector production fell again in November (pmi.spglobal.com)
+- 01/12 15:21 · [-] France&#x92;s Fiscal Strains: A European Test of a Global Challenge (pimco.com)
 - 01/12 14:51 · [low] Statement of Jensen Huang (punchbowl.news)
 - 01/12 14:45 · [-] Euro zone inflation eases from three-year high &#x97; but rate hike still looms (cnbc.com)
 - 01/12 14:30 · [low] BoE's Breeden says mortgage and housing markets are clearly suffering as monetary policy weighs on them (@MarketsCapApp)
@@ -95,13 +97,11 @@ Máximos iguales [27264.25] · mínimos iguales [27193.0, 27325.75]
 - 01/12 08:04 · [low] UK annual house price growth stalls in November (nationwide.co.uk)
 - 01/12 07:39 · [-] Global Central Banks Hike Interest Rates Amid High Energy Prices (oilprice.com)
 - 01/12 06:31 · [low] RBA Index of Commodity Prices - November 2026 (rba.gov.au)
-- 01/12 05:59 · [-] Vintage Pok\u00e9mon Cards Sell For Over Seven-Figures At Auction (articles.starcitygames.com)
-- 01/12 05:13 · [-] U.S. Dollar Tests Yearly Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY (fxempire.com)
 
 ## Estadísticas (últimos 46 días)
-Rango medio: 1053.2 pts (20d) · 1224.0 pts (5d)
+Rango medio: 1056.0 pts (20d) · 1224.0 pts (5d)
 Toma PDH 41 % · toma PDL 54 % · ambos 9 %
 Sesión del máximo: {'Asia': 40, 'NY': 38, 'otro': 13, 'Londres': 9} · del mínimo: {'NY': 36, 'Asia': 23, 'otro': 23, 'Londres': 17}
 Ayer fue un día: neutro
-tras dia bajista fuerte: {'casos': 11, 'pct_toma_pdl': 82, 'pct_toma_pdh': 9, 'pct_cierra_arriba_de_apertura': 45, 'rebote_medio_desde_apertura': 328.4}
-tras dia alcista fuerte: {'casos': 12, 'pct_toma_pdh': 67, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 50, 'retroceso_medio_desde_apertura': 569.1}
+tras dia bajista fuerte: {'casos': 11, 'pct_toma_pdl': 82, 'pct_toma_pdh': 9, 'pct_cierra_arriba_de_apertura': 45, 'rebote_medio_desde_apertura': 331.3}
+tras dia alcista fuerte: {'casos': 12, 'pct_toma_pdh': 67, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 50, 'retroceso_medio_desde_apertura': 573.8}
