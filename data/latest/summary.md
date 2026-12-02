@@ -1,12 +1,13 @@
-# NQ datos · 2026-12-02 01:55 (NY)
+# NQ datos · 2026-12-02 02:25 (NY)
 
-Precio: **27314.5**
+Precio: **27242.75**
 
 Reglas FVG: tocar o atravesar con mecha NO invalida; solo se invalida con CIERRE de vela más allá del extremo contrario y entonces pasa a IFVG (cambia de papel). Importancia alta/media/baja según tamaño, desplazamiento, si está virgen y cercanía al precio: prioriza los de importancia alta.
 
 Día anterior (2026-12-01): PDH 27613.25 · PDL 27036.75 · cierre 27545.0 · semana 26782.75–27613.25
 - asia: 27273.5 – 27540.5
-- overnight: 27273.5 – 27544.25
+- londres: 27233.75 – 27310.75
+- overnight: 27233.75 – 27544.25
 
 ## 4h: alcista · HH y HL · CHoCH/MSS alcista: cierre por encima de 27137.00 (30/11 09:00 NY)
 Swing highs [26504.25, 27137.0, 27613.25] · swing lows [25998.0, 25027.5, 26870.25]
@@ -21,11 +22,11 @@ Fib alcista (mínimo → máximo): 26870.25–27613.25 · 50 % 27241.75 · OTE 2
 - FVG alcista 26436.0–26782.75 (CE 26609.38, virgen, importancia media, 2026-11-27 09:00)
 - IFVG alcista 26574.5–26707.0 (CE 26640.75, invertido 27/11 09:00, importancia media, 2026-11-24 01:00)
 - FVG alcista 26169.5–26230.0 (CE 26199.75, tocado, importancia baja, 2026-11-25 17:00)
-- FVG alcista 25812.25–26007.0 (CE 25909.62, virgen, importancia media, 2026-11-25 13:00)
+- FVG alcista 25812.25–25997.5 (CE 25904.88, virgen, importancia media, 2026-11-25 13:00)
 
-## 1h: alcista · HH y HL · BOS alcista: cierre por encima de 27317.50 (01/12 06:00 NY)
+## 1h: bajista · HH y HL · CHoCH/MSS bajista: cierre por debajo de 27273.50 (02/12 02:00 NY)
 Swing highs [27239.5, 27317.5, 27613.25] · swing lows [27040.75, 27140.5, 27273.5]
-Fib bajista (máximo → mínimo): 27273.5–27613.25 · 50 % 27443.38 · OTE 27484.15/27513.02/27541.9 · precio en discount
+Fib bajista (máximo → mínimo): 27233.75–27613.25 · 50 % 27423.5 · OTE 27469.04/27501.3/27533.56 · precio en discount
 - FVG bajista 29180.0–29443.25 (CE 29311.62, virgen, importancia alta, 2026-10-29 16:00)
 - FVG bajista 28096.0–28376.5 (CE 28236.25, tocado, importancia alta, 2026-11-13 09:00)
 - FVG bajista 28059.75–28110.5 (CE 28085.12, virgen, importancia media, 2026-11-15 20:00)
@@ -34,30 +35,31 @@ Fib bajista (máximo → mínimo): 27273.5–27613.25 · 50 % 27443.38 · OTE 27
 - IFVG alcista 27062.75–27078.0 (CE 27070.38, invertido 30/11 12:00, importancia baja, 2026-11-30 03:00)
 - FVG alcista 26816.0–26935.0 (CE 26875.5, tocado, importancia media, 2026-11-29 18:00)
 - FVG alcista 26697.0–26782.75 (CE 26739.88, virgen, importancia media, 2026-11-27 12:30)
+- FVG alcista 25812.25–25960.25 (CE 25886.25, tocado, importancia baja, 2026-11-25 13:00)
 - FVG alcista 25299.25–25664.75 (CE 25482.0, virgen, importancia alta, 2026-11-25 12:00)
 
-## 15m: bajista · LH y HL · BOS bajista: cierre por debajo de 27440.50 (01/12 21:15 NY)
-Swing highs [27544.25, 27381.0, 27362.5] · swing lows [27448.25, 27273.5, 27280.0]
-- IFVG bajista 27396.0–27410.5 (CE 27403.25, invertido 01/12 21:45, importancia baja, 2026-12-01 10:45)
-- FVG bajista 27365.75–27384.5 (CE 27375.12, tocado, importancia media, 2026-12-01 21:45)
-- FVG alcista 27265.5–27363.5 (CE 27314.5, tocado, importancia alta, 2026-12-01 10:30)
-- IFVG bajista 27339.0–27349.5 (CE 27344.25, invertido 01/12 23:45, importancia media, 2026-12-01 22:45)
+## 15m: bajista · LH y HL · BOS bajista: cierre por debajo de 27273.50 (02/12 02:15 NY)
+Swing highs [27613.25, 27544.25, 27381.0] · swing lows [27448.25, 27273.5, 27280.0]
+- FVG bajista 27365.75–27384.5 (CE 27375.12, tocado, importancia baja, 2026-12-01 21:45)
+- IFVG bajista 27265.5–27363.5 (CE 27314.5, invertido 02/12 02:00, importancia alta, 2026-12-01 10:30)
+- IFVG bajista 27339.0–27349.5 (CE 27344.25, invertido 01/12 23:45, importancia baja, 2026-12-01 22:45)
+- FVG bajista 27270.0–27289.25 (CE 27279.62, virgen, importancia media, 2026-12-02 02:00)
 - FVG alcista 27112.75–27116.5 (CE 27114.62, virgen, importancia media, 2026-12-01 02:45)
-- FVG alcista 27089.5–27100.0 (CE 27094.75, virgen, importancia baja, 2026-12-01 02:30)
-- FVG alcista 26829.25–26895.25 (CE 26862.25, tocado, importancia baja, 2026-11-29 18:15)
+- FVG alcista 27089.5–27100.0 (CE 27094.75, virgen, importancia media, 2026-12-01 02:30)
+- FVG alcista 26829.25–26895.25 (CE 26862.25, tocado, importancia media, 2026-11-29 18:15)
 - FVG alcista 26641.25–26783.5 (CE 26712.38, tocado, importancia alta, 2026-11-27 12:45)
 
-## 5m: alcista · HH y HL · CHoCH/MSS alcista: cierre por encima de 27316.00 (02/12 01:40 NY)
-Swing highs [27362.5, 27316.0, 27321.75] · swing lows [27280.0, 27280.75, 27287.5]
-- FVG bajista 27439.5–27446.5 (CE 27443.0, tocado, importancia baja, 2026-12-01 21:10)
+## 5m: bajista · HH y LL · BOS bajista: cierre por debajo de 27273.50 (02/12 02:20 NY)
+Swing highs [27362.5, 27316.0, 27321.75] · swing lows [27280.75, 27287.5, 27233.75]
 - FVG bajista 27388.75–27408.5 (CE 27398.62, virgen, importancia media, 2026-12-01 21:45)
 - FVG bajista 27364.25–27386.0 (CE 27375.12, tocado, importancia media, 2026-12-01 21:50)
-- IFVG bajista 27331.5–27347.25 (CE 27339.38, invertido 01/12 23:55, importancia media, 2026-12-01 22:50)
 - FVG bajista 27329.5–27340.25 (CE 27334.88, virgen, importancia media, 2026-12-02 00:35)
 - IFVG bajista 27326.0–27340.25 (CE 27333.12, invertido 02/12 00:35, importancia media, 2026-12-02 00:25)
-- FVG alcista 27265.5–27293.75 (CE 27279.62, tocado, importancia media, 2026-12-01 10:30)
+- IFVG bajista 27265.5–27293.75 (CE 27279.62, invertido 02/12 02:10, importancia alta, 2026-12-01 10:30)
+- FVG bajista 27275.75–27283.5 (CE 27279.62, virgen, importancia media, 2026-12-02 02:05)
 - FVG alcista 27092.75–27100.0 (CE 27096.38, virgen, importancia baja, 2026-12-01 02:40)
 - FVG alcista 27078.75–27084.0 (CE 27081.38, virgen, importancia baja, 2026-12-01 02:35)
+- FVG alcista 27019.0–27030.0 (CE 27024.5, tocado, importancia baja, 2026-11-30 11:50)
 - FVG alcista 26666.25–26783.5 (CE 26724.88, tocado, importancia alta, 2026-11-27 12:55)
 Máximos iguales [27316.88] · mínimos iguales [27336.62, 27280.38]
 
@@ -95,9 +97,9 @@ Sin eventos de impacto alto o medio.
 - 01/12 18:52 · [low] Trump: If leadership changed in Iran, it would be fine (@financialjuice)
 
 ## Estadísticas (últimos 46 días)
-Rango medio: 1037.5 pts (20d) · 1013.9 pts (5d)
+Rango medio: 1034.6 pts (20d) · 1013.9 pts (5d)
 Toma PDH 43 % · toma PDL 52 % · ambos 9 %
 Sesión del máximo: {'NY': 40, 'Asia': 40, 'otro': 13, 'Londres': 6} · del mínimo: {'NY': 34, 'Asia': 26, 'otro': 23, 'Londres': 17}
 Ayer fue un día: alcista fuerte
-tras dia bajista fuerte: {'casos': 11, 'pct_toma_pdl': 82, 'pct_toma_pdh': 9, 'pct_cierra_arriba_de_apertura': 45, 'rebote_medio_desde_apertura': 331.3}
-tras dia alcista fuerte: {'casos': 12, 'pct_toma_pdh': 67, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 50, 'retroceso_medio_desde_apertura': 573.8}
+tras dia bajista fuerte: {'casos': 11, 'pct_toma_pdl': 82, 'pct_toma_pdh': 9, 'pct_cierra_arriba_de_apertura': 45, 'rebote_medio_desde_apertura': 328.4}
+tras dia alcista fuerte: {'casos': 12, 'pct_toma_pdh': 67, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 50, 'retroceso_medio_desde_apertura': 569.1}
