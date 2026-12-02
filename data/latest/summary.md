@@ -1,6 +1,6 @@
-# NQ datos · 2026-12-02 02:25 (NY)
+# NQ datos · 2026-12-02 02:40 (NY)
 
-Precio: **27242.75**
+Precio: **27264.5**
 
 Reglas FVG: tocar o atravesar con mecha NO invalida; solo se invalida con CIERRE de vela más allá del extremo contrario y entonces pasa a IFVG (cambia de papel). Importancia alta/media/baja según tamaño, desplazamiento, si está virgen y cercanía al precio: prioriza los de importancia alta.
 
@@ -22,7 +22,7 @@ Fib alcista (mínimo → máximo): 26870.25–27613.25 · 50 % 27241.75 · OTE 2
 - FVG alcista 26436.0–26782.75 (CE 26609.38, virgen, importancia media, 2026-11-27 09:00)
 - IFVG alcista 26574.5–26707.0 (CE 26640.75, invertido 27/11 09:00, importancia media, 2026-11-24 01:00)
 - FVG alcista 26169.5–26230.0 (CE 26199.75, tocado, importancia baja, 2026-11-25 17:00)
-- FVG alcista 25812.25–25997.5 (CE 25904.88, virgen, importancia media, 2026-11-25 13:00)
+- FVG alcista 25812.25–26007.0 (CE 25909.62, virgen, importancia media, 2026-11-25 13:00)
 
 ## 1h: bajista · HH y HL · CHoCH/MSS bajista: cierre por debajo de 27273.50 (02/12 02:00 NY)
 Swing highs [27239.5, 27317.5, 27613.25] · swing lows [27040.75, 27140.5, 27273.5]
@@ -39,11 +39,11 @@ Fib bajista (máximo → mínimo): 27233.75–27613.25 · 50 % 27423.5 · OTE 27
 - FVG alcista 25299.25–25664.75 (CE 25482.0, virgen, importancia alta, 2026-11-25 12:00)
 
 ## 15m: bajista · LH y HL · BOS bajista: cierre por debajo de 27273.50 (02/12 02:15 NY)
-Swing highs [27613.25, 27544.25, 27381.0] · swing lows [27448.25, 27273.5, 27280.0]
-- FVG bajista 27365.75–27384.5 (CE 27375.12, tocado, importancia baja, 2026-12-01 21:45)
+Swing highs [27544.25, 27381.0, 27362.5] · swing lows [27448.25, 27273.5, 27280.0]
+- FVG bajista 27365.75–27384.5 (CE 27375.12, tocado, importancia media, 2026-12-01 21:45)
 - IFVG bajista 27265.5–27363.5 (CE 27314.5, invertido 02/12 02:00, importancia alta, 2026-12-01 10:30)
-- IFVG bajista 27339.0–27349.5 (CE 27344.25, invertido 01/12 23:45, importancia baja, 2026-12-01 22:45)
-- FVG bajista 27270.0–27289.25 (CE 27279.62, virgen, importancia media, 2026-12-02 02:00)
+- IFVG bajista 27339.0–27349.5 (CE 27344.25, invertido 01/12 23:45, importancia media, 2026-12-01 22:45)
+- FVG bajista 27270.0–27289.25 (CE 27279.62, tocado, importancia media, 2026-12-02 02:00)
 - FVG alcista 27112.75–27116.5 (CE 27114.62, virgen, importancia media, 2026-12-01 02:45)
 - FVG alcista 27089.5–27100.0 (CE 27094.75, virgen, importancia media, 2026-12-01 02:30)
 - FVG alcista 26829.25–26895.25 (CE 26862.25, tocado, importancia media, 2026-11-29 18:15)
@@ -70,6 +70,7 @@ Sin eventos de impacto alto o medio.
 - Próximo ALTO: 2026-12-04 14:30 · Unemployment Rate · previsión 4.1%
 
 ## Titulares últimas 24 h (Forex Factory News, hora de Alemania, más recientes arriba)
+- 02/12 08:43 · [medium] Swiss November Consumer Prices Rise 1.4% Y/Y; Est. +1.4% (@FirstSquawk)
 - 02/12 07:35 · [-] Lessons from 2026 (robinjbrooks.substack.com)
 - 02/12 06:26 · [-] Warren Buffett bet on Japan when few others would. It became a $20 billion triumph (cnbc.com)
 - 02/12 05:53 · [high] Japan top economic panel member Nagahama: risk of Japan returning to deflation is quite low (@financialjuice)
@@ -94,12 +95,11 @@ Sin eventos de impacto alto o medio.
 - 01/12 20:45 · [-] US Dollar Short-term Outlook: USD Rally Tests Make-or-Break Resistance Ahead of NFP (forex.com)
 - 01/12 19:56 · [-] US: It's still a low-hire, low-fire job market, latest survey data shows (finance.yahoo.com)
 - 01/12 19:20 · [-] How To Think About Europe&#x92;s Populists (robinjbrooks.substack.com)
-- 01/12 18:52 · [low] Trump: If leadership changed in Iran, it would be fine (@financialjuice)
 
 ## Estadísticas (últimos 46 días)
-Rango medio: 1034.6 pts (20d) · 1013.9 pts (5d)
+Rango medio: 1037.5 pts (20d) · 1013.9 pts (5d)
 Toma PDH 43 % · toma PDL 52 % · ambos 9 %
 Sesión del máximo: {'NY': 40, 'Asia': 40, 'otro': 13, 'Londres': 6} · del mínimo: {'NY': 34, 'Asia': 26, 'otro': 23, 'Londres': 17}
 Ayer fue un día: alcista fuerte
-tras dia bajista fuerte: {'casos': 11, 'pct_toma_pdl': 82, 'pct_toma_pdh': 9, 'pct_cierra_arriba_de_apertura': 45, 'rebote_medio_desde_apertura': 328.4}
-tras dia alcista fuerte: {'casos': 12, 'pct_toma_pdh': 67, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 50, 'retroceso_medio_desde_apertura': 569.1}
+tras dia bajista fuerte: {'casos': 11, 'pct_toma_pdl': 82, 'pct_toma_pdh': 9, 'pct_cierra_arriba_de_apertura': 45, 'rebote_medio_desde_apertura': 331.3}
+tras dia alcista fuerte: {'casos': 12, 'pct_toma_pdh': 67, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 50, 'retroceso_medio_desde_apertura': 573.8}

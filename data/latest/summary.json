@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-02 07:35",
-  "ultima_vela_ny": "2026-12-02 02:25",
-  "precio": 27242.75,
+  "generado_utc": "2026-12-02 07:54",
+  "ultima_vela_ny": "2026-12-02 02:40",
+  "precio": 27264.5,
   "dia_anterior": {
     "fecha": "2026-12-01",
     "PDH": 27613.25,
@@ -156,10 +156,10 @@
         },
         {
           "tf": "4h",
-          "arriba": 25997.5,
+          "arriba": 26007.0,
           "abajo": 25812.25,
-          "ce": 25904.88,
-          "tamano": 185.25,
+          "ce": 25909.62,
+          "tamano": 194.75,
           "hora_ny": "2026-11-25 13:00",
           "tipo": "alcista",
           "estado": "virgen",
@@ -332,9 +332,9 @@
         "tendencia": "bajista · LH y HL",
         "evento": "BOS bajista: cierre por debajo de 27273.50 (02/12 02:15 NY)",
         "ultimos_swing_high": [
-          27613.25,
           27544.25,
-          27381.0
+          27381.0,
+          27362.5
         ],
         "ultimos_swing_low": [
           27448.25,
@@ -352,7 +352,7 @@
           "hora_ny": "2026-12-01 21:45",
           "tipo": "bajista",
           "estado": "tocado",
-          "importancia": "baja"
+          "importancia": "media"
         },
         {
           "tf": "15m",
@@ -374,7 +374,7 @@
           "hora_ny": "2026-12-01 22:45",
           "tipo": "IFVG bajista",
           "estado": "invertido 01/12 23:45",
-          "importancia": "baja"
+          "importancia": "media"
         },
         {
           "tf": "15m",
@@ -384,7 +384,7 @@
           "tamano": 19.25,
           "hora_ny": "2026-12-02 02:00",
           "tipo": "bajista",
-          "estado": "virgen",
+          "estado": "tocado",
           "importancia": "media"
         },
         {
@@ -579,7 +579,7 @@
   },
   "estadisticas": {
     "dias_analizados": 46,
-    "rango_medio_20d": 1034.6,
+    "rango_medio_20d": 1037.5,
     "rango_medio_5d": 1013.9,
     "pct_dias_toman_pdh": 43,
     "pct_dias_toman_pdl": 52,
@@ -601,14 +601,14 @@
       "pct_toma_pdl": 82,
       "pct_toma_pdh": 9,
       "pct_cierra_arriba_de_apertura": 45,
-      "rebote_medio_desde_apertura": 328.4
+      "rebote_medio_desde_apertura": 331.3
     },
     "tras_dia_alcista_fuerte": {
       "casos": 12,
       "pct_toma_pdh": 67,
       "pct_toma_pdl": 33,
       "pct_cierra_abajo_de_apertura": 50,
-      "retroceso_medio_desde_apertura": 569.1
+      "retroceso_medio_desde_apertura": 573.8
     },
     "dia_anterior_tipo": "alcista fuerte"
   },
@@ -643,6 +643,12 @@
     }
   ],
   "noticias_24h": [
+    {
+      "hora_alemania": "02/12 08:43",
+      "titular": "Swiss November Consumer Prices Rise 1.4% Y/Y; Est. +1.4%",
+      "fuente": "@FirstSquawk",
+      "impacto": "medium"
+    },
     {
       "hora_alemania": "02/12 07:35",
       "titular": "Lessons from 2026",
@@ -786,12 +792,6 @@
       "titular": "How To Think About Europe&#x92;s Populists",
       "fuente": "robinjbrooks.substack.com",
       "impacto": "-"
-    },
-    {
-      "hora_alemania": "01/12 18:52",
-      "titular": "Trump: If leadership changed in Iran, it would be fine",
-      "fuente": "@financialjuice",
-      "impacto": "low"
     }
   ]
 }
