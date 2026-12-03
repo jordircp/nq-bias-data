@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-03 14:05",
-  "ultima_vela_ny": "2026-12-03 08:55",
-  "precio": 27269.25,
+  "generado_utc": "2026-12-03 14:35",
+  "ultima_vela_ny": "2026-12-03 09:25",
+  "precio": 27302.25,
   "dia_anterior": {
     "fecha": "2026-12-02",
     "PDH": 27553.0,
@@ -145,10 +145,10 @@
         },
         {
           "tf": "4h",
-          "arriba": 26007.0,
+          "arriba": 25997.5,
           "abajo": 25812.25,
-          "ce": 25909.62,
-          "tamano": 194.75,
+          "ce": 25904.88,
+          "tamano": 185.25,
           "hora_ny": "2026-11-25 13:00",
           "tipo": "alcista",
           "estado": "virgen",
@@ -258,6 +258,17 @@
         },
         {
           "tf": "1h",
+          "arriba": 27258.5,
+          "abajo": 27154.0,
+          "ce": 27206.25,
+          "tamano": 104.5,
+          "hora_ny": "2026-12-03 08:00",
+          "tipo": "alcista",
+          "estado": "virgen",
+          "importancia": "alta"
+        },
+        {
+          "tf": "1h",
           "arriba": 27177.0,
           "abajo": 27154.0,
           "ce": 27165.5,
@@ -288,17 +299,6 @@
           "tipo": "alcista",
           "estado": "virgen",
           "importancia": "media"
-        },
-        {
-          "tf": "1h",
-          "arriba": 25960.25,
-          "abajo": 25812.25,
-          "ce": 25886.25,
-          "tamano": 148.0,
-          "hora_ny": "2026-11-25 13:00",
-          "tipo": "alcista",
-          "estado": "tocado",
-          "importancia": "baja"
         },
         {
           "tf": "1h",
@@ -394,6 +394,17 @@
         },
         {
           "tf": "15m",
+          "arriba": 27265.75,
+          "abajo": 27223.5,
+          "ce": 27244.62,
+          "tamano": 42.25,
+          "hora_ny": "2026-12-03 08:45",
+          "tipo": "alcista",
+          "estado": "tocado",
+          "importancia": "media"
+        },
+        {
+          "tf": "15m",
           "arriba": 27213.75,
           "abajo": 27206.75,
           "ce": 27210.25,
@@ -435,17 +446,6 @@
           "tipo": "alcista",
           "estado": "tocado",
           "importancia": "alta"
-        },
-        {
-          "tf": "15m",
-          "arriba": 25479.0,
-          "abajo": 25299.25,
-          "ce": 25389.12,
-          "tamano": 179.75,
-          "hora_ny": "2026-11-25 12:00",
-          "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "baja"
         }
       ],
       "fibonacci": null,
@@ -458,12 +458,12 @@
     },
     "5m": {
       "estructura": {
-        "tendencia": "alcista · LH y HL",
-        "evento": "CHoCH/MSS alcista: cierre por encima de 27216.00 (03/12 08:40 NY)",
+        "tendencia": "alcista · HH y HL",
+        "evento": "BOS alcista: cierre por encima de 27300.00 (03/12 09:10 NY)",
         "ultimos_swing_high": [
           27274.0,
-          27274.0,
-          27216.0
+          27216.0,
+          27328.25
         ],
         "ultimos_swing_low": [
           27027.75,
@@ -481,6 +481,17 @@
           "hora_ny": "2026-12-03 03:30",
           "tipo": "bajista",
           "estado": "virgen",
+          "importancia": "baja"
+        },
+        {
+          "tf": "5m",
+          "arriba": 27453.0,
+          "abajo": 27433.75,
+          "ce": 27443.38,
+          "tamano": 19.25,
+          "hora_ny": "2026-12-03 03:35",
+          "tipo": "bajista",
+          "estado": "tocado",
           "importancia": "baja"
         },
         {
@@ -507,32 +518,21 @@
         },
         {
           "tf": "5m",
-          "arriba": 27302.25,
-          "abajo": 27290.5,
-          "ce": 27296.38,
-          "tamano": 11.75,
-          "hora_ny": "2026-12-03 05:30",
-          "tipo": "bajista",
-          "estado": "tocado",
-          "importancia": "media"
-        },
-        {
-          "tf": "5m",
           "arriba": 27281.5,
           "abajo": 27262.0,
           "ce": 27271.75,
           "tamano": 19.5,
           "hora_ny": "2026-12-03 05:55",
-          "tipo": "bajista",
-          "estado": "tocado",
+          "tipo": "IFVG alcista",
+          "estado": "invertido 03/12 09:00",
           "importancia": "media"
         },
         {
           "tf": "5m",
-          "arriba": 27264.5,
+          "arriba": 27250.75,
           "abajo": 27245.75,
-          "ce": 27255.12,
-          "tamano": 18.75,
+          "ce": 27248.25,
+          "tamano": 5.0,
           "hora_ny": "2026-12-03 08:50",
           "tipo": "alcista",
           "estado": "virgen",
@@ -569,7 +569,7 @@
           "hora_ny": "2026-12-03 08:40",
           "tipo": "alcista",
           "estado": "virgen",
-          "importancia": "media"
+          "importancia": "baja"
         },
         {
           "tf": "5m",
@@ -581,31 +581,23 @@
           "tipo": "alcista",
           "estado": "tocado",
           "importancia": "alta"
-        },
-        {
-          "tf": "5m",
-          "arriba": 27108.0,
-          "abajo": 27097.0,
-          "ce": 27102.5,
-          "tamano": 11.0,
-          "hora_ny": "2026-12-03 07:05",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 03/12 08:00",
-          "importancia": "baja"
         }
       ],
       "fibonacci": null,
       "liquidez_iguales": {
         "maximos_iguales": [
+          27328.38,
           27274.0
         ],
-        "minimos_iguales": []
+        "minimos_iguales": [
+          27258.88
+        ]
       }
     }
   },
   "estadisticas": {
     "dias_analizados": 46,
-    "rango_medio_20d": 1014.0,
+    "rango_medio_20d": 1011.1,
     "rango_medio_5d": 742.8,
     "pct_dias_toman_pdh": 41,
     "pct_dias_toman_pdl": 52,
@@ -627,14 +619,14 @@
       "pct_toma_pdl": 82,
       "pct_toma_pdh": 9,
       "pct_cierra_arriba_de_apertura": 45,
-      "rebote_medio_desde_apertura": 331.3
+      "rebote_medio_desde_apertura": 328.4
     },
     "tras_dia_alcista_fuerte": {
       "casos": 12,
       "pct_toma_pdh": 58,
       "pct_toma_pdl": 33,
       "pct_cierra_abajo_de_apertura": 58,
-      "retroceso_medio_desde_apertura": 590.5
+      "retroceso_medio_desde_apertura": 585.5
     },
     "dia_anterior_tipo": "neutro"
   },
