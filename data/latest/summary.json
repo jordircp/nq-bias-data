@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-03 03:42",
-  "ultima_vela_ny": "2026-12-02 22:30",
-  "precio": 27505.0,
+  "generado_utc": "2026-12-03 07:05",
+  "ultima_vela_ny": "2026-12-03 01:55",
+  "precio": 27525.0,
   "dia_anterior": {
     "fecha": "2026-12-02",
     "PDH": 27553.0,
@@ -19,7 +19,7 @@
     "londres": null,
     "ny_am": null,
     "overnight": {
-      "maximo": 27529.75,
+      "maximo": 27596.25,
       "minimo": 27193.0
     }
   },
@@ -27,7 +27,7 @@
   "temporalidades": {
     "4h": {
       "estructura": {
-        "tendencia": "alcista · LH y HL",
+        "tendencia": "alcista · LH y LL",
         "evento": "CHoCH/MSS alcista: cierre por encima de 27137.00 (30/11 09:00 NY)",
         "ultimos_swing_high": [
           27137.0,
@@ -35,9 +35,9 @@
           27553.0
         ],
         "ultimos_swing_low": [
-          25027.5,
           26870.25,
-          27233.75
+          27233.75,
+          27193.0
         ]
       },
       "fvg_abiertos": [
@@ -164,15 +164,15 @@
         }
       ],
       "fibonacci": {
-        "direccion": "bajista (máximo → mínimo)",
-        "maximo": 27553.0,
+        "direccion": "alcista (mínimo → máximo)",
+        "maximo": 27596.25,
         "minimo": 27193.0,
-        "hora_max": "2026-12-02 09:00",
+        "hora_max": "2026-12-02 21:00",
         "hora_min": "2026-12-02 17:00",
-        "50": 27373.0,
-        "62": 27416.2,
-        "70.5": 27446.8,
-        "79": 27477.4,
+        "50": 27394.62,
+        "62": 27346.24,
+        "70.5": 27311.96,
+        "79": 27277.68,
         "precio_en": "premium"
       },
       "liquidez_iguales": {
@@ -319,15 +319,15 @@
         }
       ],
       "fibonacci": {
-        "direccion": "bajista (máximo → mínimo)",
-        "maximo": 27553.0,
+        "direccion": "alcista (mínimo → máximo)",
+        "maximo": 27596.25,
         "minimo": 27193.0,
-        "hora_max": "2026-12-02 09:00",
+        "hora_max": "2026-12-03 00:00",
         "hora_min": "2026-12-02 18:00",
-        "50": 27373.0,
-        "62": 27416.2,
-        "70.5": 27446.8,
-        "79": 27477.4,
+        "50": 27394.62,
+        "62": 27346.24,
+        "70.5": 27311.96,
+        "79": 27277.68,
         "precio_en": "premium"
       },
       "liquidez_iguales": {
@@ -339,20 +339,42 @@
     },
     "15m": {
       "estructura": {
-        "tendencia": "bajista · LH y LL",
-        "evento": "BOS bajista: cierre por debajo de 27243.25 (02/12 19:00 NY)",
+        "tendencia": "alcista · HH y HL",
+        "evento": "BOS alcista: cierre por encima de 27539.00 (03/12 00:15 NY)",
         "ultimos_swing_high": [
-          27541.0,
           27539.0,
-          27529.75
+          27529.75,
+          27596.25
         ],
         "ultimos_swing_low": [
-          27239.0,
           27439.0,
-          27193.0
+          27193.0,
+          27445.0
         ]
       },
       "fvg_abiertos": [
+        {
+          "tf": "15m",
+          "arriba": 27566.5,
+          "abajo": 27559.75,
+          "ce": 27563.12,
+          "tamano": 6.75,
+          "hora_ny": "2026-12-03 00:15",
+          "tipo": "bajista",
+          "estado": "tocado",
+          "importancia": "baja"
+        },
+        {
+          "tf": "15m",
+          "arriba": 27513.75,
+          "abajo": 27491.25,
+          "ce": 27502.5,
+          "tamano": 22.5,
+          "hora_ny": "2026-12-03 01:15",
+          "tipo": "alcista",
+          "estado": "virgen",
+          "importancia": "media"
+        },
         {
           "tf": "15m",
           "arriba": 27481.5,
@@ -399,17 +421,6 @@
         },
         {
           "tf": "15m",
-          "arriba": 27116.5,
-          "abajo": 27112.75,
-          "ce": 27114.62,
-          "tamano": 3.75,
-          "hora_ny": "2026-12-01 02:45",
-          "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "baja"
-        },
-        {
-          "tf": "15m",
           "arriba": 26783.5,
           "abajo": 26641.25,
           "ce": 26712.38,
@@ -417,7 +428,7 @@
           "hora_ny": "2026-11-27 12:45",
           "tipo": "alcista",
           "estado": "tocado",
-          "importancia": "alta"
+          "importancia": "media"
         }
       ],
       "fibonacci": null,
@@ -431,40 +442,40 @@
     "5m": {
       "estructura": {
         "tendencia": "alcista · LH y HL",
-        "evento": "BOS alcista: cierre por encima de 27380.50 (02/12 20:30 NY)",
+        "evento": "BOS alcista: cierre por encima de 27541.00 (03/12 00:20 NY)",
         "ultimos_swing_high": [
-          27317.25,
           27529.75,
-          27521.0
+          27596.25,
+          27560.0
         ],
         "ultimos_swing_low": [
-          27193.0,
           27261.5,
-          27435.75
+          27435.75,
+          27445.0
         ]
       },
       "fvg_abiertos": [
         {
           "tf": "5m",
-          "arriba": 27586.75,
-          "abajo": 27581.0,
-          "ce": 27583.88,
-          "tamano": 5.75,
-          "hora_ny": "2026-12-01 15:50",
-          "tipo": "bajista",
-          "estado": "barrido (mecha lo atravesó, sin cierre)",
-          "importancia": "baja"
+          "arriba": 27573.5,
+          "abajo": 27519.75,
+          "ce": 27546.62,
+          "tamano": 53.75,
+          "hora_ny": "2026-12-02 21:50",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 03/12 00:50",
+          "importancia": "alta"
         },
         {
           "tf": "5m",
-          "arriba": 27563.25,
-          "abajo": 27549.5,
-          "ce": 27556.38,
-          "tamano": 13.75,
-          "hora_ny": "2026-12-01 16:05",
-          "tipo": "bajista",
-          "estado": "tocado",
-          "importancia": "media"
+          "arriba": 27510.75,
+          "abajo": 27486.5,
+          "ce": 27498.62,
+          "tamano": 24.25,
+          "hora_ny": "2026-12-03 01:20",
+          "tipo": "alcista",
+          "estado": "virgen",
+          "importancia": "alta"
         },
         {
           "tf": "5m",
@@ -501,17 +512,6 @@
         },
         {
           "tf": "5m",
-          "arriba": 27370.75,
-          "abajo": 27323.0,
-          "ce": 27346.88,
-          "tamano": 47.75,
-          "hora_ny": "2026-12-02 18:00",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 02/12 20:20",
-          "importancia": "alta"
-        },
-        {
-          "tf": "5m",
           "arriba": 27288.0,
           "abajo": 27249.5,
           "ce": 27268.75,
@@ -520,46 +520,33 @@
           "tipo": "alcista",
           "estado": "tocado",
           "importancia": "media"
-        },
-        {
-          "tf": "5m",
-          "arriba": 26783.5,
-          "abajo": 26666.25,
-          "ce": 26724.88,
-          "tamano": 117.25,
-          "hora_ny": "2026-11-27 12:55",
-          "tipo": "alcista",
-          "estado": "tocado",
-          "importancia": "alta"
         }
       ],
       "fibonacci": null,
       "liquidez_iguales": {
         "maximos_iguales": [],
-        "minimos_iguales": [
-          27262.12
-        ]
+        "minimos_iguales": []
       }
     }
   },
   "estadisticas": {
-    "dias_analizados": 47,
+    "dias_analizados": 46,
     "rango_medio_20d": 1011.1,
     "rango_medio_5d": 742.8,
-    "pct_dias_toman_pdh": 43,
-    "pct_dias_toman_pdl": 51,
+    "pct_dias_toman_pdh": 41,
+    "pct_dias_toman_pdl": 52,
     "pct_dias_toman_ambos": 9,
     "sesion_del_maximo_pct": {
-      "NY": 40,
       "Asia": 40,
+      "NY": 38,
       "otro": 15,
       "Londres": 6
     },
     "sesion_del_minimo_pct": {
-      "NY": 33,
-      "Asia": 25,
+      "NY": 34,
+      "Asia": 26,
       "otro": 23,
-      "Londres": 19
+      "Londres": 17
     },
     "tras_dia_bajista_fuerte": {
       "casos": 11,
@@ -569,11 +556,11 @@
       "rebote_medio_desde_apertura": 328.4
     },
     "tras_dia_alcista_fuerte": {
-      "casos": 13,
-      "pct_toma_pdh": 62,
-      "pct_toma_pdl": 31,
-      "pct_cierra_abajo_de_apertura": 54,
-      "retroceso_medio_desde_apertura": 544.4
+      "casos": 12,
+      "pct_toma_pdh": 58,
+      "pct_toma_pdl": 33,
+      "pct_cierra_abajo_de_apertura": 58,
+      "retroceso_medio_desde_apertura": 585.5
     },
     "dia_anterior_tipo": "neutro"
   },
