@@ -1,12 +1,12 @@
-# NQ datos · 2026-12-04 02:25 (NY)
+# NQ datos · 2026-12-04 02:55 (NY)
 
-Precio: **27015.0**
+Precio: **27006.25**
 
 Reglas FVG: tocar o atravesar con mecha NO invalida; solo se invalida con CIERRE de vela más allá del extremo contrario y entonces pasa a IFVG (cambia de papel). Importancia alta/media/baja según tamaño, desplazamiento, si está virgen y cercanía al precio: prioriza los de importancia alta.
 
 Día anterior (2026-12-03): PDH 27792.75 · PDL 27012.0 · cierre 27655.75 · semana 26782.75–27792.75
 - asia: 27091.25 – 27737.0
-- londres: 27000.0 – 27085.0
+- londres: 26965.25 – 27085.0
 - overnight: 26931.25 – 27737.0
 
 ## 4h: bajista · HH y LL · BOS bajista: cierre por debajo de 27193.00 (04/12 01:00 NY)
@@ -53,15 +53,14 @@ Swing highs [27714.25, 27737.0, 27091.0] · swing lows [27542.5, 27576.25, 26931
 - FVG alcista 25299.25–25479.0 (CE 25389.12, virgen, importancia media, 2026-11-25 12:00)
 Máximos iguales [] · mínimos iguales [27574.88]
 
-## 5m: alcista · LH y HL · CHoCH/MSS alcista: cierre por encima de 27062.75 (04/12 01:35 NY)
-Swing highs [27062.75, 27091.0, 27085.0] · swing lows [26971.5, 26931.25, 26984.75]
+## 5m: bajista · LH y HL · BOS bajista: cierre por debajo de 26984.75 (04/12 02:45 NY)
+Swing highs [27062.75, 27091.0, 27085.0] · swing lows [26931.25, 26984.75, 27000.0]
 - FVG bajista 27366.75–27407.5 (CE 27387.12, virgen, importancia media, 2026-12-03 21:30)
 - FVG bajista 27293.0–27339.5 (CE 27316.25, virgen, importancia alta, 2026-12-03 21:35)
 - FVG bajista 27146.75–27189.5 (CE 27168.12, barrido (mecha lo atravesó, sin cierre), importancia media, 2026-12-03 22:15)
 - IFVG bajista 27077.75–27141.0 (CE 27109.38, invertido 04/12 00:15, importancia alta, 2026-12-03 08:00)
-- IFVG bajista 27024.75–27071.75 (CE 27048.25, invertido 04/12 02:20, importancia alta, 2026-12-04 01:35)
-- FVG bajista 27018.25–27044.75 (CE 27031.5, virgen, importancia alta, 2026-12-04 02:20)
-- FVG alcista 26980.0–27020.0 (CE 27000.0, tocado, importancia alta, 2026-12-04 01:00)
+- FVG bajista 27042.0–27044.75 (CE 27043.38, barrido (mecha lo atravesó, sin cierre), importancia media, 2026-12-04 02:20)
+- IFVG bajista 26980.0–27020.0 (CE 27000.0, invertido 04/12 02:45, importancia alta, 2026-12-04 01:00)
 
 ## Calendario USD de hoy (Forex Factory, hora de Alemania)
 - 14:30 · Average Hourly Earnings m/m · impacto ALTO · previsión 0.3% · anterior 0.4%

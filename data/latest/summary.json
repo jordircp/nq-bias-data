@@ -1,7 +1,7 @@
 {
-  "generado_utc": "2026-12-04 07:35",
-  "ultima_vela_ny": "2026-12-04 02:25",
-  "precio": 27015.0,
+  "generado_utc": "2026-12-04 08:08",
+  "ultima_vela_ny": "2026-12-04 02:55",
+  "precio": 27006.25,
   "dia_anterior": {
     "fecha": "2026-12-03",
     "PDH": 27792.75,
@@ -18,7 +18,7 @@
     },
     "londres": {
       "maximo": 27085.0,
-      "minimo": 27000.0
+      "minimo": 26965.25
     },
     "ny_am": null,
     "overnight": {
@@ -458,17 +458,17 @@
     },
     "5m": {
       "estructura": {
-        "tendencia": "alcista · LH y HL",
-        "evento": "CHoCH/MSS alcista: cierre por encima de 27062.75 (04/12 01:35 NY)",
+        "tendencia": "bajista · LH y HL",
+        "evento": "BOS bajista: cierre por debajo de 26984.75 (04/12 02:45 NY)",
         "ultimos_swing_high": [
           27062.75,
           27091.0,
           27085.0
         ],
         "ultimos_swing_low": [
-          26971.5,
           26931.25,
-          26984.75
+          26984.75,
+          27000.0
         ]
       },
       "fvg_abiertos": [
@@ -518,25 +518,14 @@
         },
         {
           "tf": "5m",
-          "arriba": 27071.75,
-          "abajo": 27024.75,
-          "ce": 27048.25,
-          "tamano": 47.0,
-          "hora_ny": "2026-12-04 01:35",
-          "tipo": "IFVG bajista",
-          "estado": "invertido 04/12 02:20",
-          "importancia": "alta"
-        },
-        {
-          "tf": "5m",
           "arriba": 27044.75,
-          "abajo": 27018.25,
-          "ce": 27031.5,
-          "tamano": 26.5,
+          "abajo": 27042.0,
+          "ce": 27043.38,
+          "tamano": 2.75,
           "hora_ny": "2026-12-04 02:20",
           "tipo": "bajista",
-          "estado": "virgen",
-          "importancia": "alta"
+          "estado": "barrido (mecha lo atravesó, sin cierre)",
+          "importancia": "media"
         },
         {
           "tf": "5m",
@@ -545,8 +534,8 @@
           "ce": 27000.0,
           "tamano": 40.0,
           "hora_ny": "2026-12-04 01:00",
-          "tipo": "alcista",
-          "estado": "tocado",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 04/12 02:45",
           "importancia": "alta"
         }
       ],
