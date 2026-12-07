@@ -1,14 +1,14 @@
 {
-  "generado_utc": "2026-12-07 14:24",
-  "ultima_vela_ny": "2026-12-07 09:10",
-  "precio": 26633.0,
+  "generado_utc": "2026-12-07 15:03",
+  "ultima_vela_ny": "2026-12-07 09:50",
+  "precio": 26518.25,
   "dia_anterior": {
     "fecha": "2026-12-04",
     "PDH": 27737.0,
     "PDL": 26818.75,
     "cierre": 26937.75,
     "max_semana": 27120.0,
-    "min_semana": 26580.75
+    "min_semana": 26410.25
   },
   "sesiones": {
     "dia_trading": "2026-12-07",
@@ -20,7 +20,10 @@
       "maximo": 26952.25,
       "minimo": 26767.5
     },
-    "ny_am": null,
+    "ny_am": {
+      "maximo": 26640.5,
+      "minimo": 26410.25
+    },
     "overnight": {
       "maximo": 27120.0,
       "minimo": 26580.75
@@ -96,26 +99,15 @@
           "tamano": 346.75,
           "hora_ny": "2026-11-27 09:00",
           "tipo": "alcista",
-          "estado": "tocado",
-          "importancia": "media"
-        },
-        {
-          "tf": "4h",
-          "arriba": 26707.0,
-          "abajo": 26574.5,
-          "ce": 26640.75,
-          "tamano": 132.5,
-          "hora_ny": "2026-11-24 01:00",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 27/11 09:00",
+          "estado": "barrido (mecha lo atravesó, sin cierre)",
           "importancia": "media"
         },
         {
           "tf": "4h",
           "arriba": 26690.25,
-          "abajo": 26642.75,
-          "ce": 26666.5,
-          "tamano": 47.5,
+          "abajo": 26660.25,
+          "ce": 26675.25,
+          "tamano": 30.0,
           "hora_ny": "2026-12-07 05:00",
           "tipo": "bajista",
           "estado": "virgen",
@@ -142,18 +134,29 @@
           "tipo": "alcista",
           "estado": "virgen",
           "importancia": "media"
+        },
+        {
+          "tf": "4h",
+          "arriba": 25869.75,
+          "abajo": 25710.75,
+          "ce": 25790.25,
+          "tamano": 159.0,
+          "hora_ny": "2026-11-25 01:00",
+          "tipo": "IFVG alcista",
+          "estado": "invertido 25/11 13:00",
+          "importancia": "baja"
         }
       ],
       "fibonacci": {
         "direccion": "bajista (máximo → mínimo)",
         "maximo": 27792.75,
-        "minimo": 26580.75,
+        "minimo": 26410.25,
         "hora_max": "2026-12-03 09:00",
-        "hora_min": "2026-12-07 05:00",
-        "50": 27186.75,
-        "62": 27332.19,
-        "70.5": 27435.21,
-        "79": 27538.23,
+        "hora_min": "2026-12-07 09:00",
+        "50": 27101.5,
+        "62": 27267.4,
+        "70.5": 27384.91,
+        "79": 27502.42,
         "precio_en": "discount"
       },
       "liquidez_iguales": {
@@ -282,13 +285,13 @@
       "fibonacci": {
         "direccion": "bajista (máximo → mínimo)",
         "maximo": 26952.25,
-        "minimo": 26580.75,
+        "minimo": 26410.25,
         "hora_max": "2026-12-07 04:00",
-        "hora_min": "2026-12-07 08:00",
-        "50": 26766.5,
-        "62": 26811.08,
-        "70.5": 26842.66,
-        "79": 26874.24,
+        "hora_min": "2026-12-07 09:00",
+        "50": 26681.25,
+        "62": 26746.29,
+        "70.5": 26792.36,
+        "79": 26838.43,
         "precio_en": "discount"
       },
       "liquidez_iguales": {
@@ -299,7 +302,7 @@
     "15m": {
       "estructura": {
         "tendencia": "bajista · LH y LL",
-        "evento": "BOS bajista: cierre por debajo de 27022.50 (07/12 09:00 NY)",
+        "evento": "BOS bajista: cierre por debajo de 26870.25 (07/12 09:45 NY)",
         "ultimos_swing_high": [
           26833.75,
           26952.25,
@@ -332,7 +335,7 @@
           "hora_ny": "2026-12-03 21:30",
           "tipo": "bajista",
           "estado": "tocado",
-          "importancia": "alta"
+          "importancia": "media"
         },
         {
           "tf": "15m",
@@ -365,18 +368,7 @@
           "hora_ny": "2026-12-07 07:00",
           "tipo": "bajista",
           "estado": "virgen",
-          "importancia": "alta"
-        },
-        {
-          "tf": "15m",
-          "arriba": 26628.0,
-          "abajo": 26623.75,
-          "ce": 26625.88,
-          "tamano": 4.25,
-          "hora_ny": "2026-12-07 08:30",
-          "tipo": "IFVG alcista",
-          "estado": "invertido 07/12 09:00",
-          "importancia": "baja"
+          "importancia": "media"
         },
         {
           "tf": "15m",
@@ -385,8 +377,8 @@
           "ce": 26591.12,
           "tamano": 27.25,
           "hora_ny": "2026-11-27 11:30",
-          "tipo": "alcista",
-          "estado": "barrido (mecha lo atravesó, sin cierre)",
+          "tipo": "IFVG bajista",
+          "estado": "invertido 07/12 09:30",
           "importancia": "baja"
         },
         {
@@ -397,7 +389,7 @@
           "tamano": 60.25,
           "hora_ny": "2026-11-27 10:30",
           "tipo": "alcista",
-          "estado": "tocado",
+          "estado": "barrido (mecha lo atravesó, sin cierre)",
           "importancia": "alta"
         },
         {
@@ -409,6 +401,17 @@
           "hora_ny": "2026-11-25 20:00",
           "tipo": "alcista",
           "estado": "barrido (mecha lo atravesó, sin cierre)",
+          "importancia": "baja"
+        },
+        {
+          "tf": "15m",
+          "arriba": 25804.0,
+          "abajo": 25779.25,
+          "ce": 25791.62,
+          "tamano": 24.75,
+          "hora_ny": "2026-11-25 13:15",
+          "tipo": "alcista",
+          "estado": "virgen",
           "importancia": "baja"
         },
         {
@@ -432,16 +435,16 @@
     "5m": {
       "estructura": {
         "tendencia": "bajista · HH y LL",
-        "evento": "BOS bajista: cierre por debajo de 26931.25 (07/12 09:00 NY)",
+        "evento": "CHoCH/MSS bajista: cierre por debajo de 26580.75 (07/12 09:30 NY)",
         "ultimos_swing_high": [
-          26952.25,
-          26870.5,
-          26893.25
+          26893.25,
+          26642.75,
+          26660.25
         ],
         "ultimos_swing_low": [
-          26625.0,
           26624.5,
-          26580.75
+          26580.75,
+          26410.25
         ]
       },
       "fvg_abiertos": [
@@ -454,7 +457,7 @@
           "hora_ny": "2026-12-07 06:35",
           "tipo": "IFVG bajista",
           "estado": "invertido 07/12 06:50",
-          "importancia": "media"
+          "importancia": "baja"
         },
         {
           "tf": "5m",
@@ -476,17 +479,6 @@
           "hora_ny": "2026-12-07 07:05",
           "tipo": "bajista",
           "estado": "virgen",
-          "importancia": "media"
-        },
-        {
-          "tf": "5m",
-          "arriba": 26769.5,
-          "abajo": 26755.75,
-          "ce": 26762.62,
-          "tamano": 13.75,
-          "hora_ny": "2026-12-07 01:45",
-          "tipo": "IFVG bajista",
-          "estado": "invertido 07/12 07:10",
           "importancia": "baja"
         },
         {
@@ -509,7 +501,7 @@
           "hora_ny": "2026-12-07 07:40",
           "tipo": "bajista",
           "estado": "tocado",
-          "importancia": "alta"
+          "importancia": "media"
         },
         {
           "tf": "5m",
@@ -518,9 +510,9 @@
           "ce": 26613.25,
           "tamano": 21.5,
           "hora_ny": "2026-12-07 09:00",
-          "tipo": "alcista",
-          "estado": "virgen",
-          "importancia": "alta"
+          "tipo": "IFVG bajista",
+          "estado": "invertido 07/12 09:25",
+          "importancia": "media"
         }
       ],
       "fibonacci": null,
