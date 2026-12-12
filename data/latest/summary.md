@@ -1,6 +1,6 @@
-# NQ datos · 2026-12-11 15:30 (NY)
+# NQ datos · 2026-12-11 16:55 (NY)
 
-Precio: **26341.25**
+Precio: **26348.5**
 
 Reglas FVG: tocar o atravesar con mecha NO invalida; solo se invalida con CIERRE de vela más allá del extremo contrario y entonces pasa a IFVG (cambia de papel). Importancia alta/media/baja según tamaño, desplazamiento, si está virgen y cercanía al precio: prioriza los de importancia alta.
 
@@ -31,16 +31,15 @@ Fib alcista (mínimo → máximo): 25961.0–26520.75 · 50 % 26240.88 · OTE 26
 - FVG bajista 28096.0–28376.5 (CE 28236.25, tocado, importancia alta, 2026-11-13 09:00)
 - FVG bajista 27288.5–27615.25 (CE 27451.88, tocado, importancia alta, 2026-12-03 21:00)
 - FVG bajista 26456.0–26477.5 (CE 26466.75, barrido (mecha lo atravesó, sin cierre), importancia media, 2026-12-10 10:00)
-- FVG alcista 26333.25–26359.25 (CE 26346.25, barrido (mecha lo atravesó, sin cierre), importancia baja, 2026-12-11 11:00)
+- IFVG bajista 26333.25–26359.25 (CE 26346.25, invertido 11/12 15:00, importancia baja, 2026-12-11 11:00)
 - IFVG alcista 26218.75–26273.0 (CE 26245.88, invertido 11/12 10:00, importancia media, 2026-12-10 12:00)
 - FVG alcista 26164.25–26258.75 (CE 26211.5, virgen, importancia alta, 2026-12-11 10:00)
-- IFVG alcista 26183.0–26192.0 (CE 26187.5, invertido 11/12 10:00, importancia baja, 2026-12-10 13:00)
 - FVG alcista 25901.75–26033.25 (CE 25967.5, tocado, importancia media, 2026-12-11 05:00)
 - FVG alcista 25795.25–25860.75 (CE 25828.0, virgen, importancia media, 2026-12-11 04:00)
 - FVG alcista 25299.25–25664.75 (CE 25482.0, tocado, importancia alta, 2026-11-25 12:00)
 
-## 15m: alcista · LH y LL · BOS alcista: cierre por encima de 26183.00 (11/12 10:45 NY)
-Swing highs [26129.25, 26520.75, 26483.0] · swing lows [25638.25, 26029.75, 25961.0]
+## 15m: alcista · LH y HL · BOS alcista: cierre por encima de 26183.00 (11/12 10:45 NY)
+Swing highs [26520.75, 26483.0, 26372.75] · swing lows [26029.75, 25961.0, 26262.5]
 - FVG bajista 27428.0–27534.25 (CE 27481.12, virgen, importancia media, 2026-12-03 21:15)
 - FVG bajista 27291.5–27407.5 (CE 27349.5, tocado, importancia media, 2026-12-03 21:30)
 - FVG bajista 26683.25–26852.25 (CE 26767.75, virgen, importancia alta, 2026-12-10 10:00)
@@ -52,29 +51,28 @@ Swing highs [26129.25, 26520.75, 26483.0] · swing lows [25638.25, 26029.75, 259
 - FVG alcista 25833.25–25860.75 (CE 25847.0, virgen, importancia media, 2026-12-11 04:45)
 - FVG alcista 25720.25–25753.75 (CE 25737.0, virgen, importancia baja, 2026-12-11 04:15)
 
-## 5m: bajista · LH y LL · BOS bajista: cierre por debajo de 26338.50 (11/12 15:05 NY)
-Swing highs [26483.0, 26482.0, 26411.75] · swing lows [26359.25, 26412.5, 26333.25]
+## 5m: bajista · LH y HL · BOS bajista: cierre por debajo de 26338.50 (11/12 15:05 NY)
+Swing highs [26361.0, 26372.75, 26370.25] · swing lows [26262.5, 26277.25, 26332.0]
 - FVG bajista 26775.5–26881.25 (CE 26828.38, tocado, importancia alta, 2026-12-10 10:00)
 - FVG bajista 26610.0–26632.75 (CE 26621.38, virgen, importancia media, 2026-12-10 10:15)
 - FVG bajista 26400.0–26508.0 (CE 26454.0, barrido (mecha lo atravesó, sin cierre), importancia alta, 2026-12-10 10:55)
-- FVG bajista 26356.75–26372.5 (CE 26364.62, virgen, importancia media, 2026-12-11 14:50)
+- FVG bajista 26356.75–26372.5 (CE 26364.62, barrido (mecha lo atravesó, sin cierre), importancia media, 2026-12-11 14:50)
 - IFVG bajista 26354.25–26367.25 (CE 26360.75, invertido 11/12 14:55, importancia media, 2026-12-11 14:25)
-- IFVG bajista 26341.0–26353.5 (CE 26347.25, invertido 11/12 15:00, importancia media, 2026-12-11 11:15)
+- FVG alcista 26328.0–26345.5 (CE 26336.75, tocado, importancia media, 2026-12-11 16:05)
 - FVG alcista 26260.25–26270.25 (CE 26265.25, barrido (mecha lo atravesó, sin cierre), importancia baja, 2026-12-11 10:50)
 - FVG alcista 26113.25–26148.0 (CE 26130.62, virgen, importancia alta, 2026-12-11 10:20)
 - FVG alcista 25912.25–25971.5 (CE 25941.88, tocado, importancia media, 2026-12-11 05:10)
-- FVG alcista 25720.25–25768.5 (CE 25744.38, tocado, importancia baja, 2026-12-11 04:15)
-Máximos iguales [26482.5] · mínimos iguales []
+Máximos iguales [26482.5, 26371.5] · mínimos iguales [26332.62]
 
 ## Calendario USD de hoy (Forex Factory, hora de Alemania)
-- 20:00 · FOMC Member Waller Speaks · impacto medio · previsión None · anterior None
+Sin eventos de impacto alto o medio.
 
 Noticias no disponibles: HTTP Error 403: Forbidden
 
 ## Estadísticas (últimos 47 días)
-Rango medio: 909.7 pts (20d) · 791.0 pts (5d)
+Rango medio: 909.5 pts (20d) · 791.0 pts (5d)
 Toma PDH 38 % · toma PDL 62 % · ambos 15 %
 Sesión del máximo: {'Asia': 44, 'NY': 38, 'otro': 17, 'Londres': 2} · del mínimo: {'NY': 33, 'otro': 27, 'Asia': 21, 'Londres': 19}
 Ayer fue un día: alcista fuerte
-tras dia bajista fuerte: {'casos': 14, 'pct_toma_pdl': 79, 'pct_toma_pdh': 7, 'pct_cierra_arriba_de_apertura': 50, 'rebote_medio_desde_apertura': 330.6}
-tras dia alcista fuerte: {'casos': 13, 'pct_toma_pdh': 54, 'pct_toma_pdl': 46, 'pct_cierra_abajo_de_apertura': 69, 'retroceso_medio_desde_apertura': 686.8}
+tras dia bajista fuerte: {'casos': 14, 'pct_toma_pdl': 79, 'pct_toma_pdh': 7, 'pct_cierra_arriba_de_apertura': 50, 'rebote_medio_desde_apertura': 327.5}
+tras dia alcista fuerte: {'casos': 13, 'pct_toma_pdh': 54, 'pct_toma_pdl': 46, 'pct_cierra_abajo_de_apertura': 69, 'retroceso_medio_desde_apertura': 682.5}
