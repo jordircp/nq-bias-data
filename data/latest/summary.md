@@ -74,9 +74,9 @@ Sin eventos de impacto alto o medio.
 Noticias no disponibles: HTTP Error 403: Forbidden
 
 ## Estadísticas (últimos 46 días)
-Rango medio: 753.4 pts (20d) · 739.2 pts (5d)
+Rango medio: 753.2 pts (20d) · 739.2 pts (5d)
 Toma PDH 43 % · toma PDL 54 % · ambos 13 %
 Sesión del máximo: {'Asia': 36, 'NY': 36, 'otro': 26, 'Londres': 2} · del mínimo: {'NY': 34, 'Asia': 26, 'otro': 23, 'Londres': 17}
 Ayer fue un día: alcista fuerte
-tras dia bajista fuerte: {'casos': 13, 'pct_toma_pdl': 77, 'pct_toma_pdh': 15, 'pct_cierra_arriba_de_apertura': 62, 'rebote_medio_desde_apertura': 391.1}
-tras dia alcista fuerte: {'casos': 15, 'pct_toma_pdh': 60, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 67, 'retroceso_medio_desde_apertura': 577.8}
+tras dia bajista fuerte: {'casos': 13, 'pct_toma_pdl': 77, 'pct_toma_pdh': 15, 'pct_cierra_arriba_de_apertura': 62, 'rebote_medio_desde_apertura': 394.4}
+tras dia alcista fuerte: {'casos': 15, 'pct_toma_pdh': 60, 'pct_toma_pdl': 33, 'pct_cierra_abajo_de_apertura': 67, 'retroceso_medio_desde_apertura': 584.0}

@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-25 11:27",
+  "generado_utc": "2026-12-25 17:12",
   "ultima_vela_ny": "2026-12-24 12:55",
   "precio": 28277.0,
   "dia_anterior": {
@@ -619,7 +619,7 @@
   },
   "estadisticas": {
     "dias_analizados": 46,
-    "rango_medio_20d": 753.4,
+    "rango_medio_20d": 753.2,
     "rango_medio_5d": 739.2,
     "pct_dias_toman_pdh": 43,
     "pct_dias_toman_pdl": 54,
@@ -641,14 +641,14 @@
       "pct_toma_pdl": 77,
       "pct_toma_pdh": 15,
       "pct_cierra_arriba_de_apertura": 62,
-      "rebote_medio_desde_apertura": 391.1
+      "rebote_medio_desde_apertura": 394.4
     },
     "tras_dia_alcista_fuerte": {
       "casos": 15,
       "pct_toma_pdh": 60,
       "pct_toma_pdl": 33,
       "pct_cierra_abajo_de_apertura": 67,
-      "retroceso_medio_desde_apertura": 577.8
+      "retroceso_medio_desde_apertura": 584.0
     },
     "dia_anterior_tipo": "alcista fuerte"
   },
